@@ -15,7 +15,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from . import ats, generic
+from . import ats, browser_sites, generic
 from .discover import COMPANIES, MAP, load_csv
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -24,7 +24,7 @@ WORKERS = int(os.environ.get("WORKERS", "8"))
 SHARDS = max(1, int(os.environ.get("SHARDS", "1")))  # 5 = each company every 5th day
 KEEP_CLOSED_DAYS = int(os.environ.get("KEEP_CLOSED_DAYS", "30"))
 MAX_MINUTES = float(os.environ.get("MAX_MINUTES", "300"))
-JOB_FIELDS = ["company", "rank", "title", "location", "posted", "source", "url",
+JOB_FIELDS = ["company", "rank", "title", "location", "experience", "posted", "apply_by", "source", "url",
               "status", "first_seen", "last_seen", "closed_on", "id"]
 STATUS_FIELDS = ["rank", "company", "category", "careers_url", "platform", "open_jobs",
                  "last_run", "last_result", "last_success"]
@@ -32,6 +32,9 @@ STATUS_FIELDS = ["rank", "company", "category", "careers_url", "platform", "open
 
 def scrape_company(row: dict) -> tuple[list, str]:
     url = row["careers_url"]
+    special = browser_sites.match(url)
+    if special:
+        return special(url), "browser"
     kind = ats.detect(url)
     if kind in ats.FETCHERS:
         return ats.FETCHERS[kind](url), kind
