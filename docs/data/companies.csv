@@ -5,12 +5,12 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 4,State Bank Of India,Large Cap,,,0,,no careers page found yet,
 5,ICICI Bank Ltd.,Large Cap,https://www.icicicareers.com/CareerApplicant/career/job-listing/,custom,0,2026-12-06,error: HTTPError: 503 for https://www.icicicareers.com/CareerApplicant/career/job-listing/,
 6,Tata Consultancy Services Ltd.,Large Cap,https://ibegin.tcsapps.com/candidate/next/en-IN/jobs/search,browser,1175,2026-12-06,ok via browser: 1175 jobs,2026-12-06
-7,Bajaj Finance Limited,Large Cap,https://www.bajajamc.com/careers,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.bajajamc.com/careers,
+7,Bajaj Finance Limited,Large Cap,https://www.bajajamc.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 8,Larsen & Toubro Limited,Large Cap,https://www.larsentoubro.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 9,Infosys Ltd,Large Cap,https://www.infosys.com/careers/apply.html,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.infosys.com/careers/apply.html,
 10,Hindustan Unilever Ltd.,Large Cap,https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals,workday,0,2026-12-06,error: HTTPError: 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs,
 11,Life Insurance Corporation of India,Large Cap,,,0,,no careers page found yet,
-12,Maruti Suzuki India Ltd.,Large Cap,https://www.marutisuzuki.com/corporate/careers?srsltid=AY6E962SWYV1GDU0xNo6InfM6_oFXeT5rm5NGyts5Pm2U3MEwjqfR2J8,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
+12,Maruti Suzuki India Ltd.,Large Cap,https://maruti.app.param.ai/jobs/,browser,318,2026-12-06,ok via browser: 318 jobs,2026-12-06
 13,Sun Pharmaceutical Industries Ltd.,Large Cap,https://sunpharma.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 14,Mahindra & Mahindra Ltd.,Large Cap,https://jobs.mahindracareers.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 15,AXIS Bank Ltd.,Large Cap,https://www.jobaaj.com/jobs/axis-bank-jobs-in-noida-1555,custom,0,2026-12-06,skipped: robots.txt disallows https://www.jobaaj.com/jobs/axis-bank-jobs-in-noida-1555,
@@ -25,7 +25,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 24,Oil And Natural Gas Corporation Ltd,Large Cap,,,0,,no careers page found yet,
 25,Bharat Electronics Ltd.,Large Cap,https://www.aspirantai.co.in/discover/bharat-electronics-bel-recruitment,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 26,JSW Steel Limited,Large Cap,https://www.jswsteel.in/careers,custom,0,2026-12-06,error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.jswsteel.in/careers,
-27,Bajaj Finserv Limited,Large Cap,https://www.bajajamc.com/careers,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.bajajamc.com/careers,
+27,Bajaj Finserv Limited,Large Cap,https://www.bajajamc.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 28,Adani Enterprises Ltd.,Large Cap,https://eibd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 29,Hindustan Aeronautics Limited,Large Cap,https://www.jobaaj.com/jobs/hindustan-aeronautics-limited-hal-careers-jobs-24302,custom,0,2026-12-06,skipped: robots.txt disallows https://www.jobaaj.com/jobs/hindustan-aeronautics-limited-hal-careers-jobs-24302,
 30,Coal India Limited,Large Cap,https://www.rozgarassam.com/govt/coal-india-recruitment-2026-apply-online-for-660-management-trainee-posts,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -60,7 +60,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 59,Tech Mahindra Limited,Large Cap,https://recruitprox.techmahindra.com/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 60,Trent Ltd,Large Cap,https://trentlimited.com/pages/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 61,Torrent Pharmaceuticals Ltd.,Large Cap,https://www.torrentpharma.com/careers/join-us/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-62,Bharat Petroleum Corpn. Ltd.,Large Cap,https://www.bharatpetroleum.in/careers/job-openings,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.bharatpetroleum.in/careers/job-openings,
+62,Bharat Petroleum Corpn. Ltd.,Large Cap,https://www.bharatpetroleum.in/careers/job-openings,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 63,Adani Energy Solutions Limited,Large Cap,https://eibd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 64,Tata Capital Limited,Large Cap,https://www.tatacapital.com/careers.html,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 65,HDFC Life Insurance Company Limited,Large Cap,https://www.hdfclife.com/hdfc-careers/?srsltid=AY6E9604RFsRdnAOdkTLSOZvQCdJk-xzol9CpAfTYbXB12Fd_Yeap3sQ,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.hdfclife.com/hdfc-careers/?srsltid=AY6E9604RFsRdnAOdkTLSOZvQCdJk-xzol9CpAfTYbXB12Fd_Yeap3sQ,
@@ -113,7 +113,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 112,Mazagon Dock Shipbuilders Limited,Mid Cap,https://mazagondock.in/English/career/Career-Executives,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 113,United Spirits Limited,Mid Cap,https://diageo.wd3.myworkdayjobs.com/en-US/Diageo_Careers,workday,0,2026-12-06,error: HTTPError: 429 for https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs,
 114,Zydus Lifesciences Limited,Mid Cap,https://zyduslife.com/career.html,custom,0,2026-12-06,"error: SSLError: HTTPSConnectionPool(host='zyduslife.com', port=443): Max retries exceeded with url: /career.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL",
-115,Indian Hotels Co. Ltd,Mid Cap,https://careers.lemontreehotels.com/,custom,0,2026-12-06,"error: ReadTimeout: HTTPSConnectionPool(host='careers.lemontreehotels.com', port=443): Read timed out. (read timeout=25)",
+115,Indian Hotels Co. Ltd,Mid Cap,https://careers.lemontreehotels.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 116,IDBI Bank Ltd,Mid Cap,https://www.idbi.bank.in/idbi-bank-careers-current-openings.aspx,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 117,REC Limited,Mid Cap,https://recindia.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 118,Lodha Developers Limited,Mid Cap,https://www.lodhagroup.com/hr/explore-career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -145,7 +145,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 144,PB Fintech Limited (Policybazaar),Mid Cap,https://www.policybazaar.com/careers/,custom,0,2026-12-06,"error: ReadTimeout: HTTPSConnectionPool(host='www.policybazaar.com', port=443): Read timed out. (read timeout=25)",
 145,AU Small Finance Bank Limited,Mid Cap,,,0,,no careers page found yet,
 146,One 97 Communications Limited (Paytm),Mid Cap,https://jobs.lever.co/paytm,lever,184,2026-12-06,ok via lever: 184 jobs,2026-12-06
-147,Bajaj Housing Finance Limited,Mid Cap,https://www.bajajamc.com/careers,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.bajajamc.com/careers,
+147,Bajaj Housing Finance Limited,Mid Cap,https://www.bajajamc.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 148,Oracle Financial Services Software Limited,Mid Cap,https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 149,L&T Finance Limited,Mid Cap,,,0,,no careers page found yet,
 150,Federal Bank Ltd.,Mid Cap,https://www.federal.bank.in/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -174,7 +174,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 173,Biocon Ltd.,Mid Cap,https://hiringgo.com/company/biocon-biologics-jobs,careers-page,0,2026-12-06,ok via careers-page: 12 jobs,2026-12-06
 174,Coromandel International Limited,Mid Cap,https://hiringgo.com/company/coromandel-international-jobs,careers-page,0,2026-12-06,ok via careers-page: 12 jobs,2026-12-06
 175,Prestige Estates Projects Limited,Mid Cap,https://jobs.prestigeconstructions.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-176,Glenmark Pharmaceuticals Ltd,Mid Cap,https://career.glenmarkpharma.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
+176,Glenmark Pharmaceuticals Ltd,Mid Cap,https://career.glenmarkpharma.com/,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://career.glenmarkpharma.com/,2026-12-06
 177,Rail Vikas Nigam Limited,Mid Cap,https://www.notopedia.com/sarkari-job-details/6367/RVNL-(Rail-Vikas-Nigam-Limited)-Various-Post,custom,0,2026-12-06,error: TooManyRedirects: Exceeded 30 redirects.,
 178,Linde India Limited,Mid Cap,https://www.lindecareers.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 179,Oberoi Realty Limited,Mid Cap,https://www.oberoirealty.com/careers,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.oberoirealty.com/careers,
@@ -215,7 +215,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 214,Petronet LNG Ltd.,Mid Cap,https://www.petronetlng.in/openings,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 215,J.K. Cement Ltd,Mid Cap,https://careers.jkcement.com/,custom,0,2026-12-06,"error: SSLError: HTTPSConnectionPool(host='careers.jkcement.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CE",
 216,Piramal Finance Limited,Mid Cap,https://www.piramalfinance.com/careers,custom,0,2026-12-06,error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.piramalfinance.com/careers,
-217,Astral Limited,Mid Cap,https://hcm.astral-aviation.com/astral/recruitment_detail.jsp?work_type=1&link=10,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
+217,Astral Limited,Mid Cap,https://hcm.astral-aviation.com/astral/recruitment_detail.jsp?work_type=1&link=10,custom,0,2026-12-06,error: HTTPError: 503 for https://hcm.astral-aviation.com/astral/recruitment_detail.jsp?work_type=1&link=10,2026-12-06
 218,Radico Khaitan Ltd.,Mid Cap,https://radicokhaitan.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 219,Kalyan Jewellers India Limited,Mid Cap,,,0,,no careers page found yet,
 220,Embassy Office Parks REIT,Mid Cap,https://www.embassyofficeparks.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -239,7 +239,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 238,Escorts Kubota Limited,Mid Cap,https://www.escortskubota.com/career/jobs-at-ekl,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 239,Dalmia Bharat Limited,Mid Cap,https://fa-ekwr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 240,Indian Renewable Energy Development Agency Limited,Mid Cap,https://www.livelaw.in/job-updates/multiple-vacancies-at-indian-renewable-energy-development-agency-limited-ireda-305832,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-241,Poonawalla Fincorp Limited,Mid Cap,https://poonawallafincorp.com/career,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://poonawallafincorp.com/career,
+241,Poonawalla Fincorp Limited,Mid Cap,https://poonawallafincorp.com/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 242,Bagmane Prime Office REIT,Mid Cap,https://www.bagmanegroup.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 243,Endurance Technologies Limited,Mid Cap,https://www.endurancegroup.com/careers/,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.endurancegroup.com/careers/,
 244,Aster DM Healthcare Limited,Mid Cap,https://www.ziprecruiter.com/co/Aster-Dm-Healthcare/Jobs,custom,0,2026-12-06,skipped: robots.txt disallows https://www.ziprecruiter.com/co/Aster-Dm-Healthcare/Jobs,
@@ -318,7 +318,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 317,Indraprastha Gas Ltd.,Small Cap,,,0,,no careers page found yet,
 318,Aegis Vopak Terminals Limited,Small Cap,https://www.aegisvopak.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 319,Tenneco Clean Air India Limited,Small Cap,https://tennecoindia.com/career/job-opportunities-in-india/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-320,Asahi India Glass Ltd.,Small Cap,https://www.aisglass.com/careers/job-opportunities/,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.aisglass.com/careers/job-opportunities/,
+320,Asahi India Glass Ltd.,Small Cap,https://www.aisglass.com/careers/job-opportunities/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 321,KPIT Technologies Ltd,Small Cap,https://www.kpit.com/job-listing/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 322,KIOCL Limited,Small Cap,https://www.madeeasy.in/blog/kiocl-recruitment,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 323,Kirloskar Oil Engines Limited,Small Cap,https://www.kirloskaroilengines.com/careers/job-detail?jobid=a6ab352e7ed3a8&job-code=IRC10332,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -336,7 +336,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 335,Affle 3i Limited,Small Cap,https://job-boards.greenhouse.io/affle/jobs/8226356,greenhouse,1,2026-12-06,ok via greenhouse: 1 jobs,2026-12-06
 336,Netweb Technologies India Limited,Small Cap,https://netweb.zohorecruit.in/jobs/Careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 337,Aadhar Housing Finance Limited,Small Cap,https://aadharhousing.com/careers,custom,0,2026-12-06,error: HTTPError: 406 Client Error: Not Acceptable for url: https://aadharhousing.com/careers,
-338,Prime Focus Limited,Small Cap,https://primefocusglobal.com/career/,careers-page,2,2026-12-06,ok via careers-page: 2 jobs,2026-12-06
+338,Prime Focus Limited,Small Cap,https://primefocusglobal.com/career/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 339,Hatsun Agro Products Ltd.,Small Cap,https://jobgrin.co.in/food-technology-trainee-qqra50rh07-jobs-at-hatsun-agro-product-ltd,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 340,CreditAccess Grameen Ltd.,Small Cap,https://www.creditaccessgrameen.in/join-us/current-openings/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 341,Kalpataru Projects International Limited,Small Cap,https://kalpataruprojects.com/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -357,7 +357,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 356,Neuland Laboratories Limited,Small Cap,https://www.neulandlabs.com/en/careers/careers-neuland,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 357,R R Kabel Limited,Small Cap,https://www.rrkabel.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 358,Urban Company Limited,Small Cap,https://careers.urbancompany.com/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-359,Syngene International Limited,Small Cap,https://www.syngeneintl.com/careers/,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.syngeneintl.com/careers/,
+359,Syngene International Limited,Small Cap,https://www.syngeneintl.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 360,Sarda Energy & Minerals Ltd,Small Cap,http://sardametals.com/apply-job,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 361,Grindwell Norton Ltd.,Small Cap,,,0,,no careers page found yet,
 362,Anant Raj Limited,Small Cap,https://anantrajlimited.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -399,7 +399,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 398,JSW Holdings Limited,Small Cap,https://www.jsw.in/careers/,custom,0,2026-12-06,error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.jsw.in/careers/,
 399,Vedanta Power Limited,Small Cap,https://www.jobaaj.com/jobs/vedanta-power-plant-jobs,custom,0,2026-12-06,skipped: robots.txt disallows https://www.jobaaj.com/jobs/vedanta-power-plant-jobs,
 400,HFCL Limited,Small Cap,https://www.hfcl.com/company/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-401,KFin Technologies Limited,Small Cap,https://www.kfintech.com/career/,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.kfintech.com/career/,
+401,KFin Technologies Limited,Small Cap,https://www.kfintech.com/career/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 402,eClerx Services Limited,Small Cap,https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 403,Granules India Ltd.,Small Cap,https://granulesindia.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 404,Travel Food Services Limited,Small Cap,https://www.placementindia.com/job-recruiters/tfs-traval-food-service-meenambakkam-chennai-1261752-ffid/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -429,7 +429,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 428,Cohance Lifesciences Limited,Small Cap,https://www.cohance.com/careers-at-cohance/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 429,Rubicon Research Limited,Small Cap,https://www.rubicon.co.in/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 430,Alembic Pharmaceuticals Limited,Small Cap,https://alembicpharmaceuticals.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-431,Anupam Rasayan India Limited,Small Cap,https://www.anupamrasayan.com/career,custom,0,2026-12-06,"error: ConnectionError: HTTPSConnectionPool(host='www.anupamrasayan.com', port=443): Max retries exceeded with url: /career (Caused by NameResolutionError(""HTTPSConnection(ho",
+431,Anupam Rasayan India Limited,Small Cap,https://www.anupamrasayan.com/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 432,Chennai Petroleum Corporation Ltd.,Small Cap,,,0,,no careers page found yet,
 433,Maharashtra Scooters Ltd.,Small Cap,https://www.disneycareers.com/en/location/maharashtra-jobs/391/1269750-1264418/3,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 434,Zydus Wellness Limited,Small Cap,https://www.zydushealthcare.com/career-vacancies/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -456,7 +456,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 455,DOMS Industries Limited,Small Cap,https://www.jobaaj.com/company/the-doms-careers,custom,0,2026-12-06,skipped: robots.txt disallows https://www.jobaaj.com/company/the-doms-careers,
 456,KSB Limited,Small Cap,https://ksb.wd3.myworkdayjobs.com/KSB_ExternalCareerSite,workday,0,2026-12-06,error: HTTPError: 429 for https://ksb.wd3.myworkdayjobs.com/wday/cxs/ksb/KSB_ExternalCareerSite/jobs,
 457,Finolex Cables Ltd.,Small Cap,https://www.finolexpipes.com/career/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-458,V-Guard Industries Ltd.,Small Cap,https://www.vguard.in/careers/apply-now,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.vguard.in/careers/apply-now,
+458,V-Guard Industries Ltd.,Small Cap,https://www.vguard.in/careers/apply-now,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 459,Fine Organic Industries Limited,Small Cap,https://www.fineorganics.com/career/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 460,Sterlite Technologies Limited,Small Cap,https://careers.sterliteelectric.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 461,Jammu and Kashmir Bank Ltd.,Small Cap,https://assets.verandarace.com/Blog/Jammu-Kashmir-Bank-Recruitment-Notification-2026-Banking-Associate-Clerk-Jammu-and-Kashmir-Veranda-RACE.pdf,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -500,7 +500,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 499,INOX India Limited,Small Cap,https://inoxcva.com/careers.php,custom,0,2026-12-06,"error: SSLError: HTTPSConnectionPool(host='inoxcva.com', port=443): Max retries exceeded with url: /careers.php (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
 500,Signatureglobal (India) Limited,Small Cap,https://www.signatureglobal.in/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 501,Jupiter Wagons Limited,Small Cap,https://jil-jupiter.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-502,Alivus Life Sciences Limited,Small Cap,https://www.alivus.com/careers/join-us/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
+502,Alivus Life Sciences Limited,Small Cap,https://www.alivus.com/careers/join-us/,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.alivus.com/careers/join-us/,2026-12-06
 503,Engineers India Ltd.,Small Cap,https://engineersindia.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 504,Happy Forgings Limited,Small Cap,,,0,,no careers page found yet,
 505,Privi Speciality Chemicals Limited,Small Cap,https://privi.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -510,7 +510,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 509,SKF India (Industrial) Limited,Small Cap,https://career.skf.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 510,Can Fin Homes Ltd.,Small Cap,https://www.canfinhomes.com/Career/Index,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 511,Azad Engineering Limited,Small Cap,https://azad.in/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-512,Jaiprakash Power Ventures Limited,Small Cap,https://www.levels.fyi/companies/jaiprakash-power-ventures/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
+512,Jaiprakash Power Ventures Limited,Small Cap,https://www.levels.fyi/companies/jaiprakash-power-ventures/jobs,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.levels.fyi/companies/jaiprakash-power-ventures/jobs,2026-12-06
 513,Nuvoco Vistas Corporation Limited,Small Cap,https://careers.nuvoco.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 514,Home First Finance Company India Limited,Small Cap,https://homefirstindia.com/careers?srsltid=AY6E960zoM6t5mauk4ha6JVvHHzmAy82nsTukb3xq5d95y0PW2reSM7-,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 515,Black Box Limited,Small Cap,https://jobs.globalhrcommunity.com/employer/black-box/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -575,7 +575,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 574,Eureka Forbes Limited,Small Cap,https://www.jobaaj.com/company/eureka-forbes-ltd-careers,custom,0,2026-12-06,skipped: robots.txt disallows https://www.jobaaj.com/company/eureka-forbes-ltd-careers,
 575,NCC Limited,Small Cap,https://www.ncc.com/about-ncc/work-at-ncc/available-jobs/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 576,Olectra Greentech Limited,Small Cap,https://www.olectra.com/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-577,Lemon Tree Hotels Limited,Small Cap,https://careers.lemontreehotels.com/,custom,0,2026-12-06,"error: ReadTimeout: HTTPSConnectionPool(host='careers.lemontreehotels.com', port=443): Read timed out. (read timeout=25)",
+577,Lemon Tree Hotels Limited,Small Cap,https://careers.lemontreehotels.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 578,Park Medi World Limited,Small Cap,https://www.parkhospital.in/career,custom,0,2026-12-06,skipped: robots.txt disallows https://www.parkhospital.in/career,
 579,Voltamp Transformers Limited,Small Cap,https://www.voltamptransformers.com/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 580,Strides Pharma Science Limited,Small Cap,https://www.strides.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -588,7 +588,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 587,Time Technoplast Limited,Small Cap,https://www.timetechnoplast.com/career/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 588,Sedemac Mechatronics Limited,Small Cap,https://getmereferred.com/job-listing/lead-engineer-quality-assurance-sedemac-pune-8-to-10-years-experience-0a48f7e6-21be-467c-941a-f86d8f215a41,careers-page,7,2026-12-06,ok via careers-page: 7 jobs,2026-12-06
 589,Shadowfax Technologies Limited,Small Cap,https://www.shadowfax.in/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-590,Banco Products (India) Ltd.,Small Cap,https://bancoindia.com/careers/,custom,0,2026-12-06,"error: ReadTimeout: HTTPSConnectionPool(host='bancoindia.com', port=443): Read timed out. (read timeout=25)",
+590,Banco Products (India) Ltd.,Small Cap,https://bancoindia.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 591,Star Cement Limited,Small Cap,,,0,,no careers page found yet,
 592,Marksans Pharma Ltd.,Small Cap,https://www.marksanspharma.com/careers.html,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 593,HealthCare Global Enterprises Limited,Small Cap,https://www.globalhealthcareresource.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -604,13 +604,13 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 603,Jyothy Labs Limited,Small Cap,,,0,,no careers page found yet,
 604,Jupiter Life Line Hospitals Limited,Small Cap,https://www.jupiterhospital.com/thane/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 605,Jayaswal Neco Industries Ltd,Small Cap,https://www.necoindia.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-606,Varroc Engineering Limited,Small Cap,https://www.varroc.com/careers,custom,0,2026-12-06,"error: ConnectTimeout: HTTPSConnectionPool(host='www.varroc.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww",
+606,Varroc Engineering Limited,Small Cap,https://www.varroc.com/careers,custom,0,2026-12-06,"error: SSLError: HTTPSConnectionPool(host='www.varroc.com', port=443): Max retries exceeded with url: /careers (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C",
 607,RHI Magnesita India Limited,Small Cap,https://www.rhimagnesitaindia.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 608,Kama Holdings Limited,Small Cap,https://www.kama.info/en/company/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 609,India Shelter Finance Corporation Limited,Small Cap,https://www.indiashelter.in/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 610,Tata Teleservices (Maharashtra) Ltd.,Small Cap,https://fa-evmm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 611,Safari Industries (India) Ltd.,Small Cap,https://bebee.com/in/companies/safari-industries-india/jobs,careers-page,11,2026-12-06,ok via careers-page: 11 jobs,2026-12-06
-612,Triveni Engineering & Industries Ltd,Small Cap,https://www.trivenigroup.com/join-us-listing,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.trivenigroup.com/join-us-listing,
+612,Triveni Engineering & Industries Ltd,Small Cap,https://www.trivenigroup.com/join-us-listing,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 613,SKF India Ltd.,Small Cap,https://career.skf.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 614,Sanofi India Ltd,Small Cap,https://sanofi.wd3.myworkdayjobs.com/SanofiCareers,workday,0,2026-12-06,error: HTTPError: 429 for https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs,
 615,Manorama Industries Limited,Small Cap,https://manoramagroup.co.in/career-current-openings,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -767,7 +767,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 766,Surya Roshni Ltd.,Small Cap,https://groupsurya.co.in/job-opening.php,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 767,Midwest Gold Ltd,Small Cap,https://www.ziprecruiter.com/co/midwest-energy/Jobs/full-time,custom,0,2026-12-06,skipped: robots.txt disallows https://www.ziprecruiter.com/co/midwest-energy/Jobs/full-time,
 768,Sunflag Iron & Steel Co. Ltd.,Small Cap,https://sunflagsteel.com/job-openings/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-769,Raymond Lifestyle Limited,Small Cap,https://www.raymond.in/career,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.raymond.in/career,
+769,Raymond Lifestyle Limited,Small Cap,https://www.raymond.in/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 770,Wakefit Innovations Limited,Small Cap,https://www.wakefit.co/sleepintern/job-description?srsltid=AY6E963kHGEZnp-TpIuo4rWutn22myEEYA0XiM7iH7r3lR7yFFuLG-Qa,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.wakefit.co/sleepintern/job-description?srsltid=AY6E963kHGEZnp-TpIuo4rWutn22myEEYA0XiM7iH7r3lR7yFFuLG-,
 771,Puravankara Limited,Small Cap,https://www.puravankara.com/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 772,Sunteck Realty Ltd,Small Cap,https://interview.jobaaj.com/compOverview/sunteck-realty-careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -801,12 +801,12 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 800,V.I.P. Industries Ltd.,Small Cap,,,0,,no careers page found yet,
 801,Juniper Hotels Limited,Small Cap,https://juniperhotels.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 802,IFB Industries Limited,Small Cap,https://www.ifbindustries.com/career.php,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-803,Electrosteel Castings Ltd.,Small Cap,https://www.electrosteel.com/career,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.electrosteel.com/career,
+803,Electrosteel Castings Ltd.,Small Cap,https://www.electrosteel.com/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 804,Omnitech Engineering Limited,Small Cap,https://omnitecheng.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 805,RattanIndia Enterprises Limited,Small Cap,https://rattanindia.in/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 806,Suven Life Sciences Ltd.,Small Cap,https://www.suven.com/careers.aspx,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 807,Epigral Limited,Small Cap,https://www.industrialguide.co.in/2026/02/epigral-limited-dahej-gujarat-job.html,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-808,India Tourism Development Corporation,Small Cap,https://www.bankersadda.com/india-tourism-development-corporation-recruitment/,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.bankersadda.com/india-tourism-development-corporation-recruitment/,
+808,India Tourism Development Corporation,Small Cap,https://www.bankersadda.com/india-tourism-development-corporation-recruitment/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 809,Shilchar Technologies Ltd.,Small Cap,https://shilchar.com/power/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 810,Sterling and Wilson Renewable Energy Limited,Small Cap,https://www.sterlingandwilsonre.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 811,Responsive Industries Ltd,Small Cap,https://broadridge.wd5.myworkdayjobs.com/Careers/job/Bengaluru-EPIP-Industrial-Area/B4_JR1085008,workday,0,2026-12-06,error: HTTPError: 429 for https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/jobs,
@@ -907,7 +907,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 906,Samhi Hotels Limited,Small Cap,https://www.jobaaj.com/company/samhi-hotels-ltd-careers,custom,0,2026-12-06,skipped: robots.txt disallows https://www.jobaaj.com/company/samhi-hotels-ltd-careers,
 907,Bondada Engineering Limited,Small Cap,https://www.bondada.net/careers/job-opportunities,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 908,Ellenbarrie Industrial Gases Limited,Small Cap,https://app.jobitus.com/jobseeker/industrial-gases-jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-909,HeidelbergCement India Limited,Small Cap,https://heidelberg.wd502.myworkdayjobs.com/careersHEIDELBERG,workday,0,2026-12-06,error: HTTPError: 429 for https://heidelberg.wd502.myworkdayjobs.com/wday/cxs/heidelberg/careersHEIDELBERG/jobs,
+909,HeidelbergCement India Limited,Small Cap,https://heidelberg.wd502.myworkdayjobs.com/careersHEIDELBERG,workday,76,2026-12-06,ok via workday: 76 jobs,2026-12-06
 910,Indiabulls Limited,Small Cap,https://www.indiabulls.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 911,IndiQube Spaces Limited,Small Cap,https://indiqube.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 912,Advanced Enzyme Technologies Limited,Small Cap,https://www.advancedenzymes.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -924,7 +924,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 923,RPG Life Sciences Limited,Small Cap,https://jobs.rpggroup.com/go/RPG-Life-Sciences/9352000/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 924,Lux Industries Limited,Small Cap,https://luxglobal.co.in/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 925,Shanthi Gears Ltd.,Small Cap,https://shanthisocialservices.org/career.aspx,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-926,IndoStar Capital Finance Limited,Small Cap,https://www.indostarcapital.com/careers,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.indostarcapital.com/careers,
+926,IndoStar Capital Finance Limited,Small Cap,https://www.indostarcapital.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 927,Anand Rathi Share and Stock Brokers Limited,Small Cap,https://anandrathi.com/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 928,Timex Group India Ltd,Small Cap,https://timexgroup.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 929,Colab Platforms Limited,Small Cap,https://job-boards.greenhouse.io/colabsoftware,greenhouse,25,2026-12-06,ok via greenhouse: 25 jobs,2026-12-06
@@ -944,7 +944,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 943,Steel Strips & Wheels Ltd,Small Cap,,,0,,no careers page found yet,
 944,Kirloskar Industries Ltd,Small Cap,https://www.kirloskaroilengines.com/careers/job-detail?jobid=a6a632cbf82b63,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 945,Tourism Finance Corpn. Of India Ltd,Small Cap,,,0,,no careers page found yet,
-946,Raymond Realty Limited,Small Cap,https://www.raymond.in/career,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.raymond.in/career,
+946,Raymond Realty Limited,Small Cap,https://www.raymond.in/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 947,Ramky Infrastructure Limited,Small Cap,https://ramky.com/index.php/careers.html,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 948,Heritage Foods Limited,Small Cap,https://heritagefoods.zohorecruit.in/jobs/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 949,Flair Writing Industries Limited,Small Cap,https://flairpens.com/career.html,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -964,7 +964,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 963,Marathon Nextgen Realty Ltd,Small Cap,https://marathon.in/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 964,Bajaj Hindusthan Sugar Limited,Small Cap,https://www.bajajhindusthan.com/current-job-opnings.php,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 965,Rossell Techsys Limited,Small Cap,https://qualys.wd5.myworkdayjobs.com/Careers/job/Pune/Senior-Software-Engineer_R0004910,workday,0,2026-12-06,error: HTTPError: 429 for https://qualys.wd5.myworkdayjobs.com/wday/cxs/qualys/Careers/jobs,
-966,Muthoot Microfin Limited,Small Cap,https://muthootmicrofin.com/careers/,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://muthootmicrofin.com/careers/,
+966,Muthoot Microfin Limited,Small Cap,https://muthootmicrofin.com/careers/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 967,Share India Securities Limited,Small Cap,https://www.shareindia.com/about-us/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 968,Sambhv Steel Tubes Limited,Small Cap,https://www.sambhv.com/careers.php,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 969,KDDL Ltd,Small Cap,https://www.kddl.com/career/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -980,7 +980,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 979,Dishman Carbogen Amcis Limited,Small Cap,https://www.carbogen-amcis.com/careers/open-positions,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 980,Bhagiradha Chemicals and Industries,Small Cap,,,0,,no careers page found yet,
 981,EFC (I) Limited,Small Cap,https://efclimited.in/career/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-982,Raymond Limited,Small Cap,https://www.raymond.in/career,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.raymond.in/career,
+982,Raymond Limited,Small Cap,https://www.raymond.in/career,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 983,Nalwa Sons Investment Ltd,Small Cap,https://www.finploy.com/jobs-in-nalwa-sons-investments-ltd,careers-page,1,2026-12-06,ok via careers-page: 1 jobs,2026-12-06
 984,Rashi Peripherals Limited,Small Cap,https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bangalore-Karnataka-India,workday,0,2026-12-06,error: HTTPError: 429 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs,
 985,63 Moons Technologies Limited,Small Cap,https://www.63moons.com/careers/current-openings.aspx,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
