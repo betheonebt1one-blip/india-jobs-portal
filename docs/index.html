@@ -69,7 +69,7 @@ function render() {
     <div class="job">
       <div>
         <div class="title">${esc(j.title)}${daysAgo(j.first_seen) < 1 ? '<span class="new">NEW</span>' : ""}</div>
-        <div class="meta">${esc(j.company)} · ${esc(j.location || "Location not listed")}${j.posted ? " · " + esc(j.posted) : ""}</div>
+        <div class="meta">${esc(j.company)} · ${esc(j.location || "Location not listed")}${j.experience ? " · " + esc(j.experience) : ""}${j.posted ? " · " + esc(j.posted) : ""}${j.apply_by ? " · apply by " + esc(j.apply_by) : ""}</div>
       </div>
       <a class="apply" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Apply on company site</a>
     </div>`).join("") : '<div class="empty">No jobs match these filters.</div>';

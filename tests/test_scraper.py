@@ -84,3 +84,28 @@ def test_merge_open_closed():
     assert out["b"]["status"] == "closed" and out["b"]["closed_on"] == "2026-12-06"
     assert out["c"]["status"] == "open"   # company 2 not scraped today -> unchanged
     assert "d" not in out                 # closed > 30 days ago -> dropped
+
+
+def test_tcs_parser():
+    from scraper import browser_sites
+    payload = {"content": [{"id": "436503J", "title": "Transformation Lead", "location": "Bengaluru",
+                            "minimumExperienceInYears": 6, "maximumExperienceInYears": 12,
+                            "applyBy": "2026-12-06T23:59:59+05:30", "walkIn": False}], "totalPages": 1}
+    j = browser_sites.parse_tcs(payload)[0]
+    assert j["id"] == "tcs:436503J" and j["experience"] == "6-12 yrs" and j["apply_by"] == "2026-12-06"
+    assert j["url"] == "https://ibegin.tcsapps.com/candidate/next/en-IN/jobs/436503J"
+    assert browser_sites.match("https://ibegin.tcsapps.com/candidate/next/en-IN/jobs/search")
+    assert browser_sites.match("https://www.tcs.com/careers") is None
+
+
+def test_param_parser():
+    from scraper import browser_sites
+    data = {"data": {"Production": {"jobs": [{"id": "62594453", "title": "Civil Engineer", "slug": "civil-engineer-959",
+             "created_at": "2026-11-18T07:27:56Z", "locations": ["Mehsana", "Manesar"], "min_exp": 24, "max_exp": 72,
+             "added_by_email": "someone@example.com", "is_remote": False,
+             "apply_url": "https://maruti.app.param.ai/jobs/civil-engineer-959"}]}}}
+    j = browser_sites.parse_param(data, "https://maruti.app.param.ai")[0]
+    assert j["experience"] == "2-6 yrs" and j["posted"] == "2026-11-18" and j["location"] == "Mehsana, Manesar"
+    assert j["url"].endswith("/jobs/civil-engineer-959") and "someone" not in str(j)
+    assert browser_sites.match("https://maruti.app.param.ai/jobs/").__name__ == "fetch_param"
+    assert browser_sites.match("https://evil-app.param.ai.example.com/") is None
