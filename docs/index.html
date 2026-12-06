@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open jobs at India's top 1000 companies</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#6b6b70; --line:#e6e6ea; --bg:#fafafa; --accent:#0b5cad; --open:#127a3c; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:20px 16px; }
+  .wrap { max-width:1000px; margin:0 auto; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:13px; }
+  .filters { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:8px; margin-top:14px; }
+  input, select { width:100%; padding:9px 10px; border:1px solid var(--line); border-radius:8px; font:inherit; background:#fff; }
+  main { padding:16px; }
+  .count { color:var(--muted); font-size:13px; margin-bottom:8px; }
+  .job { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:8px;
+         display:flex; justify-content:space-between; gap:12px; align-items:center; }
+  .title { font-weight:600; }
+  .meta { color:var(--muted); font-size:13px; }
+  .new { color:var(--open); font-weight:600; font-size:12px; margin-left:6px; }
+  a.apply { white-space:nowrap; text-decoration:none; background:var(--accent); color:#fff; padding:7px 12px; border-radius:8px; font-size:13px; }
+  button.more { display:block; margin:12px auto; padding:9px 16px; border:1px solid var(--line); border-radius:8px; background:#fff; font:inherit; cursor:pointer; }
+  .empty { text-align:center; color:var(--muted); padding:40px 0; }
+  @media (max-width:700px) { .filters { grid-template-columns:1fr 1fr; } .job { flex-direction:column; align-items:flex-start; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Open jobs at India's top 1000 companies</h1>
+  <div class="sub" id="updated">Loading…</div>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Search job title or company (e.g. analyst, intern, TCS)">
+    <input id="loc" type="search" placeholder="Location (e.g. Pune)">
+    <select id="cat"><option value="">All company sizes</option><option>Large Cap</option><option>Mid Cap</option><option>Small Cap</option></select>
+    <select id="age"><option value="">Any time</option><option value="1">New today</option><option value="7">Found in last 7 days</option><option value="30">Found in last 30 days</option></select>
+  </div>
+</div></header>
+<main class="wrap">
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+  <button class="more" id="more" hidden>Show more</button>
+</main>
+<script>
+const PAGE = 100;
+let all = [], shown = PAGE, catByRank = {};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+const daysAgo = d => d ? Math.floor((Date.now() - Date.parse(d + "T00:00:00Z")) / 864e5) : 9999;
+
+function filtered() {
+  const q = $("q").value.trim().toLowerCase(), loc = $("loc").value.trim().toLowerCase();
+  const cat = $("cat").value, age = +$("age").value || 0;
+  return all.filter(j =>
+    (!q || (j.title + " " + j.company).toLowerCase().includes(q)) &&
+    (!loc || (j.location || "").toLowerCase().includes(loc)) &&
+    (!cat || catByRank[j.rank] === cat) &&
+    (!age || daysAgo(j.first_seen) < age));
+}
+
+function render() {
+  const rows = filtered();
+  $("count").textContent = rows.length.toLocaleString("en-IN") + " open jobs";
+  $("list").innerHTML = rows.length ? rows.slice(0, shown).map(j => `
+    <div class="job">
+      <div>
+        <div class="title">${esc(j.title)}${daysAgo(j.first_seen) < 1 ? '<span class="new">NEW</span>' : ""}</div>
+        <div class="meta">${esc(j.company)} · ${esc(j.location || "Location not listed")}${j.posted ? " · " + esc(j.posted) : ""}</div>
+      </div>
+      <a class="apply" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Apply on company site</a>
+    </div>`).join("") : '<div class="empty">No jobs match these filters.</div>';
+  $("more").hidden = rows.length <= shown;
+}
+
+["q", "loc", "cat", "age"].forEach(id => $(id).addEventListener("input", () => { shown = PAGE; render(); }));
+$("more").addEventListener("click", () => { shown += PAGE; render(); });
+
+Promise.all([
+  fetch("data/jobs.json").then(r => r.json()),
+  fetch("data/companies.csv").then(r => r.ok ? r.text() : "").catch(() => "")
+]).then(([data, csv]) => {
+  csv.split("\n").slice(1).forEach(line => {
+    const m = line.match(/^(\d+),(?:"[^"]*"|[^,]*),([^,]*)/);
+    if (m) catByRank[m[1]] = m[2];
+  });
+  all = (data.jobs || []).filter(j => j.status === "open");
+  $("updated").textContent = data.updated
+    ? "Updated daily from companies' own careers pages · last update " + new Date(data.updated).toLocaleString("en-IN")
+    : "First update has not run yet.";
+  render();
+}).catch(() => { $("updated").textContent = "Could not load jobs data."; });
+</script>
+</body>
+</html>
