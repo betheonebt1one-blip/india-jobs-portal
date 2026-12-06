@@ -1,0 +1,1001 @@
+rank,company,symbol,category,avg_mcap_cr,search_name
+1,Reliance Industries Ltd,RELIANCE,Large Cap,1873286.78,Reliance Industries
+2,HDFC Bank Ltd.,HDFCBANK,Large Cap,1286453.23,HDFC Bank
+3,Bharti Airtel Ltd.,BHARTIARTL,Large Cap,1116490.61,Bharti Airtel
+4,State Bank Of India,SBIN,Large Cap,975713.59,State Bank Of India
+5,ICICI Bank Ltd.,ICICIBANK,Large Cap,948443.53,ICICI Bank
+6,Tata Consultancy Services Ltd.,TCS,Large Cap,934781.75,Tata Consultancy Services
+7,Bajaj Finance Limited,BAJFINANCE,Large Cap,580333.46,Bajaj Finance
+8,Larsen & Toubro Limited,LT,Large Cap,546374.69,Larsen & Toubro
+9,Infosys Ltd,INFY,Large Cap,536257.83,Infosys
+10,Hindustan Unilever Ltd.,HINDUNILVR,Large Cap,529072.74,Hindustan Unilever
+11,Life Insurance Corporation of India,LICI,Large Cap,519009.81,Life Insurance Corporation of India
+12,Maruti Suzuki India Ltd.,MARUTI,Large Cap,440748.87,Maruti Suzuki India
+13,Sun Pharmaceutical Industries Ltd.,SUNPHARMA,Large Cap,421556.63,Sun Pharmaceutical Industries
+14,Mahindra & Mahindra Ltd.,M&M,Large Cap,406922.61,Mahindra & Mahindra
+15,AXIS Bank Ltd.,AXISBANK,Large Cap,405167.74,AXIS Bank
+16,Kotak Mahindra Bank Ltd.,KOTAKBANK,Large Cap,394000.87,Kotak Mahindra Bank
+17,ITC Ltd,ITC,Large Cap,386419.10,ITC
+18,Titan Company Limited,TITAN,Large Cap,373566.29,Titan Company
+19,HCL Technologies Ltd,HCLTECH,Large Cap,371546.26,HCL Technologies
+20,NTPC Limited,NTPC,Large Cap,360545.68,NTPC
+21,Adani Ports and Special Economic Zone Ltd,ADANIPORTS,Large Cap,360359.34,Adani Ports and Special Economic Zone
+22,UltraTech Cement Ltd,ULTRACEMCO,Large Cap,348419.69,UltraTech Cement
+23,Adani Power Limited,ADANIPOWER,Large Cap,346677.10,Adani Power
+24,Oil And Natural Gas Corporation Ltd,ONGC,Large Cap,338167.71,Oil And Natural Gas Corporation
+25,Bharat Electronics Ltd.,BEL,Large Cap,313322.55,Bharat Electronics
+26,JSW Steel Limited,JSWSTEEL,Large Cap,300885.96,JSW Steel
+27,Bajaj Finserv Limited,BAJAJFINSV,Large Cap,295681.67,Bajaj Finserv
+28,Adani Enterprises Ltd.,ADANIENT,Large Cap,287077.06,Adani Enterprises
+29,Hindustan Aeronautics Limited,HAL,Large Cap,283580.75,Hindustan Aeronautics
+30,Coal India Limited,COALINDIA,Large Cap,274226.65,Coal India
+31,Bajaj Auto Limited,BAJAJ-AUTO,Large Cap,272660.71,Bajaj Auto
+32,Power Grid Corporation of India Limited,POWERGRID,Large Cap,271274.97,Power Grid Corporation of India
+33,Avenue Supermarts Limited,DMART,Large Cap,264697.66,Avenue Supermarts
+34,Nestle India Ltd.,NESTLEIND,Large Cap,256387.95,Nestle India
+35,Hindustan Zinc Ltd.,HINDZINC,Large Cap,252528.13,Hindustan Zinc
+36,Tata Steel Limited,TATASTEEL,Large Cap,250562.63,Tata Steel
+37,Eternal Limited,ETERNAL,Large Cap,247378.98,Eternal
+38,Asian Paints Ltd.,ASIANPAINT,Large Cap,240479.16,Asian Paints
+39,Hindalco Industries Ltd.,HINDALCO,Large Cap,221152.70,Hindalco Industries
+40,Wipro Ltd.,WIPRO,Large Cap,219093.66,Wipro
+41,Indian Oil Corporation Ltd.,IOC,Large Cap,215441.20,Indian Oil Corporation
+42,Shriram Finance Limited,SHRIRAMFIN,Large Cap,204051.52,Shriram Finance
+43,Eicher Motors Ltd.,EICHERMOT,Large Cap,199680.77,Eicher Motors
+44,Grasim Industries Ltd,GRASIM,Large Cap,194967.33,Grasim Industries
+45,SBI Life Insurance Company Limited,SBILIFE,Large Cap,192367.62,SBI Life Insurance Company
+46,Adani Green Energy Limited,ADANIGREEN,Large Cap,184601.23,Adani Green Energy
+47,Vedanta Aluminium Metal Limited,VAML,Large Cap,180909.30,Vedanta Aluminium Metal
+48,InterGlobe Aviation Limited,INDIGO,Large Cap,178593.79,InterGlobe Aviation
+49,TVS Motor Company Ltd.,TVSMOTOR,Large Cap,170886.13,TVS Motor Company
+50,Divi's Laboratories Ltd.,DIVISLAB,Large Cap,169324.59,Divi's Laboratories
+51,Hyundai Motor India Limited,HYUNDAI,Large Cap,163324.23,Hyundai Motor India
+52,Varun Beverages Limited,VBL,Large Cap,161045.52,Varun Beverages
+53,Jio Financial Services Limited,JIOFIN,Large Cap,159487.43,Jio Financial Services
+54,Tata Motors Limited,TMCV,Large Cap,157503.29,Tata Motors
+55,ICICI Prudential Asset Management Company Limited,ICICIAMC,Large Cap,152775.07,ICICI Prudential Asset Management Company
+56,DLF Limited,DLF,Large Cap,149059.19,DLF
+57,Pidilite Industries Ltd.,PIDILITIND,Large Cap,147107.29,Pidilite Industries
+58,Bank Of Baroda,BANKBARODA,Large Cap,146181.93,Bank Of Baroda
+59,Tech Mahindra Limited,TECHM,Large Cap,145630.37,Tech Mahindra
+60,Trent Ltd,TRENT,Large Cap,144052.64,Trent
+61,Torrent Pharmaceuticals Ltd.,TORNTPHARM,Large Cap,143557.29,Torrent Pharmaceuticals
+62,Bharat Petroleum Corpn. Ltd.,BPCL,Large Cap,141518.11,Bharat Petroleum
+63,Adani Energy Solutions Limited,ADANIENSOL,Large Cap,140982.83,Adani Energy Solutions
+64,Tata Capital Limited,TATACAP,Large Cap,140951.67,Tata Capital
+65,HDFC Life Insurance Company Limited,HDFCLIFE,Large Cap,139786.96,HDFC Life Insurance Company
+66,LTM Limited,LTM,Large Cap,138927.28,LTM
+67,Muthoot Finance Limited,MUTHOOTFIN,Large Cap,138915.20,Muthoot Finance
+68,Power Finance Corporation Ltd,PFC,Large Cap,137600.91,Power Finance Corporation
+69,Indian Railway Finance Corporation,IRFC,Large Cap,136808.15,Indian Railway Finance Corporation
+70,Cholamandalam Investment and Finance Company Ltd,CHOLAFIN,Large Cap,136762.06,Cholamandalam Investment and Finance Company
+71,Britannia Industries Ltd.,BRITANNIA,Large Cap,136329.20,Britannia Industries
+72,Cummins India Ltd.,CUMMINSIND,Large Cap,135864.45,Cummins India
+73,Solar Industries India Limited,SOLARINDS,Large Cap,135237.42,Solar Industries India
+74,BSE Ltd.,BSE,Large Cap,134291.28,BSE
+75,Union Bank of India,UNIONBANK,Large Cap,133704.45,Union Bank of India
+76,ABB India Limited,ABB,Large Cap,133314.16,ABB India
+77,Samvardhana Motherson International Limited,MOTHERSON,Large Cap,133108.66,Samvardhana Motherson International
+78,Punjab National Bank,PNB,Large Cap,131611.20,Punjab National Bank
+79,Tata Motors Passenger Vehicles Limited,TMPV,Large Cap,131044.05,Tata Motors Passenger Vehicles
+80,Canara Bank,CANBK,Large Cap,127341.10,Canara Bank
+81,Tata Power Co. Ltd,TATAPOWER,Large Cap,126046.23,Tata Power
+82,Polycab India Limited,POLYCAB,Large Cap,123520.03,Polycab India
+83,Vodafone Idea Limited,IDEA,Large Cap,123358.48,Vodafone Idea
+84,Vedanta Ltd.,VEDL,Large Cap,122260.19,Vedanta
+85,Hitachi Energy India Limited,POWERINDIA,Large Cap,121537.76,Hitachi Energy India
+86,Siemens Ltd.,SIEMENS,Large Cap,120256.23,Siemens
+87,Jindal Steel Limited,JINDALSTEL,Large Cap,119287.70,Jindal Steel
+88,CG Power and Industrial Solutions Limited,CGPOWER,Large Cap,118912.96,CG Power and Industrial Solutions
+89,Indian Bank,INDIANB,Large Cap,118258.61,Indian Bank
+90,Ambuja Cements Ltd.,AMBUJACEM,Large Cap,116085.72,Ambuja Cements
+91,Bajaj Holdings & Investment Limited,BAJAJHLDNG,Large Cap,116073.21,Bajaj Holdings & Investment
+92,Indus Towers Limited,INDUSTOWER,Large Cap,113369.05,Indus Towers
+93,Godrej Consumer Products Ltd.,GODREJCP,Large Cap,112832.09,Godrej Consumer Products
+94,Tata Consumer Products Limited,TATACONSUM,Large Cap,112651.80,Tata Consumer Products
+95,Billionbrains Garage Ventures Limited (Groww),GROWW,Large Cap,112112.84,Groww
+96,HDFC Asset Management Company Limited,HDFCAMC,Large Cap,111796.95,HDFC Asset Management Company
+97,Apollo Hospitals Enterprises Ltd.,APOLLOHOSP,Large Cap,110663.01,Apollo Hospitals Enterprises
+98,Bharat Heavy Electricals Ltd.,BHEL,Large Cap,109928.78,Bharat Heavy Electricals
+99,Cipla Ltd.,CIPLA,Large Cap,108564.90,Cipla
+100,Gail (India) Ltd.,GAIL,Large Cap,106346.15,Gail
+101,Bosch Ltd,BOSCHLTD,Mid Cap,106278.23,Bosch
+102,Siemens Energy India Limited,ENRIN,Mid Cap,106264.58,Siemens Energy India
+103,Hero MotoCorp Limited,HEROMOTOCO,Mid Cap,106190.32,Hero MotoCorp
+104,Dr. Reddy's Laboratories Ltd.,DRREDDY,Mid Cap,105965.15,Dr. Reddy's Laboratories
+105,Lupin Ltd,LUPIN,Mid Cap,103590.38,Lupin
+106,GMR Airports Limited,GMRAIRPORT,Mid Cap,103220.50,GMR Airports
+107,Ashok Leyland Ltd.,ASHOKLEY,Mid Cap,102984.95,Ashok Leyland
+108,LG Electronics India Limited,LGEINDIA,Mid Cap,102832.57,LG Electronics India
+109,GE Vernova T&D India Limited,GVT&D,Mid Cap,102438.37,GE Vernova T&D India
+110,Marico Limited,MARICO,Mid Cap,101409.73,Marico
+111,Max Healthcare Institute Limited,MAXHEALTH,Mid Cap,99174.22,Max Healthcare Institute
+112,Mazagon Dock Shipbuilders Limited,MAZDOCK,Mid Cap,98569.23,Mazagon Dock Shipbuilders
+113,United Spirits Limited,UNITDSPR,Mid Cap,96381.58,United Spirits
+114,Zydus Lifesciences Limited,ZYDUSLIFE,Mid Cap,95654.97,Zydus Lifesciences
+115,Indian Hotels Co. Ltd,INDHOTEL,Mid Cap,94198.53,Indian Hotels
+116,IDBI Bank Ltd,IDBI,Mid Cap,94172.32,IDBI Bank
+117,REC Limited,RECLTD,Mid Cap,92824.16,REC
+118,Lodha Developers Limited,LODHA,Mid Cap,92580.44,Lodha Developers
+119,Mankind Pharma Limited,MANKIND,Mid Cap,91894.84,Mankind Pharma
+120,Shree Cements Ltd.,SHREECEM,Mid Cap,91553.65,Shree Cements
+121,JSW Energy Limited,JSWENERGY,Mid Cap,91439.61,JSW Energy
+122,ICICI Lombard General Insurance Company Limited,ICICIGI,Mid Cap,91284.53,ICICI Lombard General Insurance Company
+123,Aditya Birla Capital Ltd,ABCAPITAL,Mid Cap,90641.10,Aditya Birla Capital
+124,Waaree Energies Limited,WAAREEENER,Mid Cap,86084.09,Waaree Energies
+125,Lenskart Solutions Limited,LENSKART,Mid Cap,85726.23,Lenskart Solutions
+126,Hindustan Petroleum Corporation Ltd,HINDPETRO,Mid Cap,85446.13,Hindustan Petroleum Corporation
+127,Bharat Forge Ltd,BHARATFORG,Mid Cap,84934.97,Bharat Forge
+128,ICICI Prudential Life Insurance Company Limited,ICICIPRULI,Mid Cap,83329.44,ICICI Prudential Life Insurance Company
+129,Persistent Systems Limited,PERSISTENT,Mid Cap,83249.34,Persistent Systems
+130,Dabur India Ltd.,DABUR,Mid Cap,82887.81,Dabur India
+131,NTPC Green Energy Limited,NTPCGREEN,Mid Cap,82152.54,NTPC Green Energy
+132,Havells India Limited,HAVELLS,Mid Cap,80757.49,Havells India
+133,Swiggy Limited,SWIGGY,Mid Cap,80242.49,Swiggy
+134,SRF Ltd.,SRF,Mid Cap,79697.83,SRF
+135,Lloyds Metals and Energy Limited,LLOYDSME,Mid Cap,78615.80,Lloyds Metals and Energy
+136,Bharti Hexacom Limited,BHARTIHEXA,Mid Cap,78568.07,Bharti Hexacom
+137,NHPC Limited,NHPC,Mid Cap,78261.33,NHPC
+138,Aurobindo Pharma Ltd.,AUROPHARMA,Mid Cap,76928.46,Aurobindo Pharma
+139,Meesho Limited,MEESHO,Mid Cap,76013.33,Meesho
+140,Oil India Limited,OIL,Mid Cap,75874.34,Oil India
+141,FSN E-Commerce Ventures Limited (Nykaa),NYKAA,Mid Cap,75121.38,Nykaa
+142,NMDC Ltd,NMDC,Mid Cap,74365.59,NMDC
+143,Torrent Power Limited,TORNTPOWER,Mid Cap,73815.32,Torrent Power
+144,PB Fintech Limited (Policybazaar),POLICYBZR,Mid Cap,73571.12,Policybazaar
+145,AU Small Finance Bank Limited,AUBANK,Mid Cap,73397.69,AU Small Finance Bank
+146,One 97 Communications Limited (Paytm),PAYTM,Mid Cap,72425.29,Paytm
+147,Bajaj Housing Finance Limited,BAJAJHFL,Mid Cap,72345.53,Bajaj Housing Finance
+148,Oracle Financial Services Software Limited,OFSS,Mid Cap,71002.82,Oracle Financial Services Software
+149,L&T Finance Limited,LTF,Mid Cap,70807.66,L&T Finance
+150,Federal Bank Ltd.,FEDERALBNK,Mid Cap,70657.94,Federal Bank
+151,National Aluminium Co. Ltd.,NATIONALUM,Mid Cap,70532.48,National Aluminium
+152,IndusInd Bank Ltd.,INDUSINDBK,Mid Cap,69581.45,IndusInd Bank
+153,Steel Authority of India Ltd.,SAIL,Mid Cap,69466.99,Steel Authority of India
+154,Info Edge (India) Ltd.,NAUKRI,Mid Cap,69213.63,Info Edge
+155,Bank of India,BANKINDIA,Mid Cap,68756.36,Bank of India
+156,Fortis Healthcare Ltd,FORTIS,Mid Cap,68481.50,Fortis Healthcare
+157,Multi Commodity Exchange of India Ltd,MCX,Mid Cap,68025.58,Multi Commodity Exchange of India
+158,Suzlon Energy Ltd.,SUZLON,Mid Cap,67854.14,Suzlon Energy
+159,Dixon Technologies (India) Limited,DIXON,Mid Cap,67374.08,Dixon Technologies
+160,Yes Bank Ltd.,YESBANK,Mid Cap,66849.24,Yes Bank
+161,SBI Cards and Payment Services Limited,SBICARD,Mid Cap,66640.05,SBI Cards and Payment Services
+162,General Insurance Corporation of India,GICRE,Mid Cap,66601.01,General Insurance Corporation of India
+163,Indian Overseas Bank,IOB,Mid Cap,66335.10,Indian Overseas Bank
+164,Alkem Laboratories Limited,ALKEM,Mid Cap,65711.38,Alkem Laboratories
+165,Adani Total Gas Limited,ATGL,Mid Cap,65555.88,Adani Total Gas
+166,UNO Minda Limited,UNOMINDA,Mid Cap,65405.51,UNO Minda
+167,IDFC First Bank Limited,IDFCFIRSTB,Mid Cap,63345.50,IDFC First Bank
+168,Schaeffler India Limited,SCHAEFFLER,Mid Cap,62397.06,Schaeffler India
+169,The Phoenix Mills Ltd.,PHOENIXLTD,Mid Cap,62294.06,Phoenix Mills
+170,Jindal Stainless Limited,JSL,Mid Cap,62024.14,Jindal Stainless
+171,Laurus Labs Limited,LAURUSLABS,Mid Cap,61936.89,Laurus Labs
+172,Nippon Life India Asset Management Limited,NAM-INDIA,Mid Cap,61855.60,Nippon Life India Asset Management
+173,Biocon Ltd.,BIOCON,Mid Cap,61355.70,Biocon
+174,Coromandel International Limited,COROMANDEL,Mid Cap,61032.52,Coromandel International
+175,Prestige Estates Projects Limited,PRESTIGE,Mid Cap,60903.00,Prestige Estates Projects
+176,Glenmark Pharmaceuticals Ltd,GLENMARK,Mid Cap,60775.22,Glenmark Pharmaceuticals
+177,Rail Vikas Nigam Limited,RVNL,Mid Cap,60262.57,Rail Vikas Nigam
+178,Linde India Limited,LINDEINDIA,Mid Cap,58326.96,Linde India
+179,Oberoi Realty Limited,OBEROIRLTY,Mid Cap,58172.43,Oberoi Realty
+180,Max Financial Services Limited,MFSL,Mid Cap,57325.32,Max Financial Services
+181,M.R.F. Ltd.,MRF,Mid Cap,57207.32,M.R.F
+182,HDB Financial Services Limited,HDBFS,Mid Cap,56780.50,HDB Financial Services
+183,Abbott India Ltd.,ABBOTINDIA,Mid Cap,56740.84,Abbott India
+184,JSW Infrastructure Limited,JSWINFRA,Mid Cap,56662.02,JSW Infrastructure
+185,Colgate-Palmolive (India) Ltd.,COLPAL,Mid Cap,56477.58,Colgate-Palmolive
+186,Bank of Maharashtra,MAHABANK,Mid Cap,56079.61,Bank of Maharashtra
+187,UPL Limited,UPL,Mid Cap,56054.64,UPL
+188,Berger Paints India Ltd,BERGEPAINT,Mid Cap,55880.70,Berger Paints India
+189,Vishal Mega Mart Limited,VMM,Mid Cap,55796.21,Vishal Mega Mart
+190,APL Apollo Tubes Limited,APLAPOLLO,Mid Cap,55066.96,APL Apollo Tubes
+191,Fertilizers and Chemicals Travancore Limited,FACT,Mid Cap,54490.25,Fertilizers and Chemicals Travancore
+192,Sundaram Finance Ltd,SUNDARMFIN,Mid Cap,54179.15,Sundaram Finance
+193,Tube Investments of India Ltd,TIINDIA,Mid Cap,52954.54,Tube Investments of India
+194,Hindustan Copper Ltd.,HINDCOPPER,Mid Cap,52824.11,Hindustan Copper
+195,Knowledge Realty Trust,KRT,Mid Cap,52761.13,Knowledge Realty Trust
+196,Godrej Properties Limited,GODREJPROP,Mid Cap,52518.08,Godrej Properties
+197,Patanjali Foods Limited,PATANJALI,Mid Cap,52391.77,Patanjali Foods
+198,Bharat Dynamics Limited,BDL,Mid Cap,48905.33,Bharat Dynamics
+199,Motilal Oswal Financial Services Limited,MOTILALOFS,Mid Cap,48128.50,Motilal Oswal Financial Services
+200,Coforge Limited,COFORGE,Mid Cap,47791.08,Coforge
+201,Tata Communications Limited,TATACOMM,Mid Cap,47437.82,Tata Communications
+202,Supreme Industries Ltd.,SUPREMEIND,Mid Cap,46514.27,Supreme Industries
+203,Mahindra & Mahindra Financial Services Limited,M&MFIN,Mid Cap,45963.42,Mahindra & Mahindra Financial Services
+204,Voltas Ltd.,VOLTAS,Mid Cap,45610.52,Voltas
+205,PI Industries Limited,PIIND,Mid Cap,45536.63,PI Industries
+206,Mphasis Limited,MPHASIS,Mid Cap,45444.65,Mphasis
+207,Indian Railway Catering & Tourism Corporation Ltd,IRCTC,Mid Cap,45248.67,Indian Railway Catering & Tourism Corporation
+208,KEI Industries Ltd.,KEI,Mid Cap,45234.70,KEI Industries
+209,Apar Industries Ltd,APARINDS,Mid Cap,44442.63,Apar Industries
+210,Balkrishna Industries Ltd.,BALKRISIND,Mid Cap,44251.52,Balkrishna Industries
+211,360 ONE WAM Limited,360ONE,Mid Cap,44225.63,360 ONE WAM
+212,Thermax Ltd.,THERMAX,Mid Cap,44153.48,Thermax
+213,Authum Investment & Infrastructure Limited,AIIL,Mid Cap,42651.67,Authum Investment & Infrastructure
+214,Petronet LNG Ltd.,PETRONET,Mid Cap,42156.51,Petronet LNG
+215,J.K. Cement Ltd,JKCEMENT,Mid Cap,42151.67,J.K. Cement
+216,Piramal Finance Limited,PIRAMALFIN,Mid Cap,41949.96,Piramal Finance
+217,Astral Limited,ASTRAL,Mid Cap,41608.34,Astral
+218,Radico Khaitan Ltd.,RADICO,Mid Cap,41393.09,Radico Khaitan
+219,Kalyan Jewellers India Limited,KALYANKJIL,Mid Cap,41306.82,Kalyan Jewellers India
+220,Embassy Office Parks REIT,EMBASSY,Mid Cap,40930.26,Embassy Office Parks REIT
+221,GlaxoSmithkline Pharmaceuticals Ltd.,GLAXO,Mid Cap,40593.39,GlaxoSmithkline Pharmaceuticals
+222,Premier Energies Limited,PREMIERENE,Mid Cap,40559.86,Premier Energies
+223,NLC India Limited,NLCINDIA,Mid Cap,39990.05,NLC India
+224,Housing & Urban Development Corporation Ltd.,HUDCO,Mid Cap,39894.26,Housing & Urban Development Corporation
+225,Cochin Shipyard Limited,COCHINSHIP,Mid Cap,39568.60,Cochin Shipyard
+226,Anthem Biosciences Limited,ANTHEM,Mid Cap,39495.37,Anthem Biosciences
+227,Page Industries Ltd.,PAGEIND,Mid Cap,39467.46,Page Industries
+228,United Breweries Ltd.,UBL,Mid Cap,39197.33,United Breweries
+229,Ipca Laboratories Ltd.,IPCALAB,Mid Cap,38654.57,Ipca Laboratories
+230,Gujarat Fluorochemicals Limited,FLUOROCHEM,Mid Cap,37942.14,Gujarat Fluorochemicals
+231,L&T Technology Services Limited,LTTS,Mid Cap,37673.28,L&T Technology Services
+232,3M India Ltd.,3MINDIA,Mid Cap,37603.84,3M India
+233,AIA Engineering Ltd.,AIAENG,Mid Cap,37379.24,AIA Engineering
+234,Container Corporation Of India Ltd.,CONCOR,Mid Cap,37253.07,Container Corporation Of India
+235,Narayana Hrudayalaya Limited,NH,Mid Cap,37113.93,Narayana Hrudayalaya
+236,Ajanta Pharma Ltd.,AJANTPHARM,Mid Cap,36652.46,Ajanta Pharma
+237,Blue Star Ltd,BLUESTARCO,Mid Cap,36222.18,Blue Star
+238,Escorts Kubota Limited,ESCORTS,Mid Cap,36171.15,Escorts Kubota
+239,Dalmia Bharat Limited,DALBHARAT,Mid Cap,36054.76,Dalmia Bharat
+240,Indian Renewable Energy Development Agency Limited,IREDA,Mid Cap,35718.03,Indian Renewable Energy Development Agency
+241,Poonawalla Fincorp Limited,POONAWALLA,Mid Cap,35562.55,Poonawalla Fincorp
+242,Bagmane Prime Office REIT,BAGMANE,Mid Cap,35145.91,Bagmane Prime Office REIT
+243,Endurance Technologies Limited,ENDURANCE,Mid Cap,35050.11,Endurance Technologies
+244,Aster DM Healthcare Limited,ASTERDM,Mid Cap,34942.73,Aster DM Healthcare
+245,ITC Hotels Limited,ITCHOTELS,Mid Cap,34846.52,ITC Hotels
+246,Procter & Gamble Hygiene & Health Care Ltd.,PGHH,Mid Cap,34227.90,Procter & Gamble Hygiene & Health Care
+247,UCO Bank,UCOBANK,Mid Cap,33813.29,UCO Bank
+248,Sona BLW Precision Forgings Limited,SONACOMS,Mid Cap,33742.43,Sona BLW Precision Forgings
+249,Godfrey Phillips India Ltd.,GODFRYPHLP,Mid Cap,33668.54,Godfrey Phillips India
+250,Godrej Industries Ltd.,GODREJIND,Mid Cap,33664.21,Godrej Industries
+251,Navin Fluorine International Limited,NAVINFLUOR,Small Cap,33441.94,Navin Fluorine International
+252,Tata Investment Corporation Ltd.,TATAINVEST,Small Cap,33335.23,Tata Investment Corporation
+253,Delhivery Limited,DELHIVERY,Small Cap,32792.96,Delhivery
+254,Hexaware Technologies Limited,HEXT,Small Cap,32736.82,Hexaware Technologies
+255,J.B. Chemicals & Pharmaceuticals Ltd,JBCHEPHARM,Small Cap,32608.88,J.B. Chemicals & Pharmaceuticals
+256,Central Bank of India,CENTRALBK,Small Cap,31957.56,Central Bank of India
+257,K.P.R. Mill Ltd.,KPRMILL,Small Cap,31797.81,K.P.R. Mill
+258,Jubilant Foodworks Limited,JUBLFOOD,Small Cap,31407.64,Jubilant Foodworks
+259,CRISIL Ltd.,CRISIL,Small Cap,31192.14,CRISIL
+260,Ather Energy Limited,ATHERENERG,Small Cap,31094.27,Ather Energy
+261,Gland Pharma Limited,GLAND,Small Cap,31085.04,Gland Pharma
+262,Global Health Limited (Medanta),MEDANTA,Small Cap,30820.53,Medanta
+263,Physicswallah Limited,PWL,Small Cap,30701.69,Physicswallah
+264,Cholamandalam Financial Holdings Limited,CHOLAHLDNG,Small Cap,30449.98,Cholamandalam Financial Holdings
+265,Mindspace Business Parks REIT,MINDSPACE,Small Cap,30449.18,Mindspace Business Parks REIT
+266,Emcure Pharmaceuticals Limited,EMCURE,Small Cap,30230.90,Emcure Pharmaceuticals
+267,Mangalore Refinery & Petrochemicals,MRPL,Small Cap,29751.96,Mangalore Refinery & Petrochemicals
+268,Go Digit General Insurance Limited,GODIGIT,Small Cap,29636.11,Go Digit General Insurance
+269,Garden Reach Shipbuilders & Engineers Limited,GRSE,Small Cap,29290.81,Garden Reach Shipbuilders & Engineers
+270,LIC Housing Finance Ltd.,LICHSGFIN,Small Cap,29253.82,LIC Housing Finance
+271,Exide Industries Ltd.,EXIDEIND,Small Cap,29229.66,Exide Industries
+272,SJVN Limited,SJVN,Small Cap,29116.56,SJVN
+273,Star Health and Allied Insurance Company Limited,STARHEALTH,Small Cap,28717.20,Star Health and Allied Insurance Company
+274,TVS Holdings Limited,TVSHLTD,Small Cap,28611.26,TVS Holdings
+275,Tata Elxsi Ltd,TATAELXSI,Small Cap,28537.57,Tata Elxsi
+276,Honeywell Automation India Ltd.,HONAUT,Small Cap,28410.61,Honeywell Automation India
+277,Bandhan Bank Limited,BANDHANBNK,Small Cap,28380.08,Bandhan Bank
+278,Gujarat Gas Limited,GUJGASLTD,Small Cap,28259.25,Gujarat Gas
+279,Karur Vysya Bank Ltd.,KARURVYSYA,Small Cap,28144.19,Karur Vysya Bank
+280,Metro Brands Limited,METROBRAND,Small Cap,28038.28,Metro Brands
+281,Apollo Tyres Ltd,APOLLOTYRE,Small Cap,28016.08,Apollo Tyres
+282,ACC Ltd,ACC,Small Cap,27898.12,ACC
+283,ZF Commercial Vehicle Control Systems India Limited,ZFCVINDIA,Small Cap,27784.79,ZF Commercial Vehicle Control Systems India
+284,Aditya Birla Sun Life AMC Limited,ABSLAMC,Small Cap,27715.27,Aditya Birla Sun Life AMC
+285,Krishna Institute of Medical Sciences Limited,KIMS,Small Cap,27675.23,Krishna Institute of Medical Sciences
+286,ITI Limited,ITI,Small Cap,27632.50,ITI
+287,Anand Rathi Wealth Limited,ANANDRATHI,Small Cap,27475.11,Anand Rathi Wealth
+288,Motherson Sumi Wiring India Limited,MSUMI,Small Cap,27246.38,Motherson Sumi Wiring India
+289,Welspun Corp Limited,WELCORP,Small Cap,27068.99,Welspun Corp
+290,Inventurus Knowledge Solutions Limited,IKS,Small Cap,26923.48,Inventurus Knowledge Solutions
+291,Central Depository Services (India) Ltd.,CDSL,Small Cap,26919.62,Central Depository Services
+292,Force Motors Limited,FORCEMOT,Small Cap,26915.93,Force Motors
+293,Himadri Speciality Chemical Ltd.,HSCL,Small Cap,26576.12,Himadri Speciality Chemical
+294,NBCC (India) Limited,NBCC,Small Cap,26182.47,NBCC
+295,Gillette India Ltd.,GILLETTE,Small Cap,26111.59,Gillette India
+296,Brookfield India Real Estate Trust,BIRET,Small Cap,25995.08,Brookfield India Real Estate Trust
+297,PTC Industries Ltd.,PTCIL,Small Cap,25891.58,PTC Industries
+298,Tata Technologies Limited,TATATECH,Small Cap,25616.33,Tata Technologies
+299,Angel One Limited,ANGELONE,Small Cap,25611.97,Angel One
+300,AWL Agri Business Limited,AWL,Small Cap,25533.89,AWL Agri Business
+301,Aegis Logistics Ltd.,AEGISLOG,Small Cap,25512.09,Aegis Logistics
+302,Amber Enterprises India Limited,AMBER,Small Cap,25488.32,Amber Enterprises India
+303,IRB Infrastructure Developers Limited,IRB,Small Cap,25451.49,IRB Infrastructure Developers
+304,Nuvama Wealth Management Limited,NUVAMA,Small Cap,25370.90,Nuvama Wealth Management
+305,Timken India Ltd,TIMKEN,Small Cap,25259.23,Timken India
+306,The New India Assurance Company Limited,NIACL,Small Cap,25207.50,New India Assurance Company
+307,Manappuram Finance Limited,MANAPPURAM,Small Cap,24941.17,Manappuram Finance
+308,Aditya Infotech Limited (CP Plus),CPPLUS,Small Cap,24998.65,CP Plus
+309,Dr. Lal Pathlabs Limited,LALPATHLAB,Small Cap,24629.53,Dr. Lal Pathlabs
+310,Kaynes Technology India Limited,KAYNES,Small Cap,24537.40,Kaynes Technology India
+311,Wockhardt Ltd,WOCKPHARMA,Small Cap,24392.73,Wockhardt
+312,Shyam Metalics and Energy Limited,SHYAMMETL,Small Cap,24200.30,Shyam Metalics and Energy
+313,PNB Housing Finance Limited,PNBHOUSING,Small Cap,24094.90,PNB Housing Finance
+314,Nexus Select Trust,NXST,Small Cap,23869.08,Nexus Select Trust
+315,Schneider Electric Infrastructure Limited,SCHNEIDER,Small Cap,23708.46,Schneider Electric Infrastructure
+316,The Ramco Cements Limited,RAMCOCEM,Small Cap,23572.28,Ramco Cements
+317,Indraprastha Gas Ltd.,IGL,Small Cap,23297.33,Indraprastha Gas
+318,Aegis Vopak Terminals Limited,AEGISVOPAK,Small Cap,23013.07,Aegis Vopak Terminals
+319,Tenneco Clean Air India Limited,TENNIND,Small Cap,22697.59,Tenneco Clean Air India
+320,Asahi India Glass Ltd.,ASAHIINDIA,Small Cap,22652.51,Asahi India Glass
+321,KPIT Technologies Ltd,KPITTECH,Small Cap,22583.10,KPIT Technologies
+322,KIOCL Limited,KIOCL,Small Cap,22463.24,KIOCL
+323,Kirloskar Oil Engines Limited,KIRLOSENG,Small Cap,22368.58,Kirloskar Oil Engines
+324,Sun TV Network Limited,SUNTV,Small Cap,22255.88,Sun TV Network
+325,Deepak Nitrite Limited,DEEPAKNTR,Small Cap,21948.38,Deepak Nitrite
+326,CESC Limited,CESC,Small Cap,21847.23,CESC
+327,Pfizer Ltd.,PFIZER,Small Cap,21712.11,Pfizer
+328,Sumitomo Chemical India Limited,SUMICHEM,Small Cap,21531.12,Sumitomo Chemical India
+329,Sai Life Sciences Limited,SAILIFE,Small Cap,21500.04,Sai Life Sciences
+330,IIFL Finance Limited,IIFL,Small Cap,21385.43,IIFL Finance
+331,Piramal Pharma Limited,PPLPHARMA,Small Cap,21333.42,Piramal Pharma
+332,Pine Labs Limited,PINELABS,Small Cap,21231.13,Pine Labs
+333,AstraZeneca Pharma India Ltd.,ASTRAZEN,Small Cap,21209.13,AstraZeneca Pharma India
+334,HBL Engineering Limited,HBLENGINE,Small Cap,21191.44,HBL Engineering
+335,Affle 3i Limited,AFFLE,Small Cap,21072.92,Affle 3i
+336,Netweb Technologies India Limited,NETWEB,Small Cap,21067.92,Netweb Technologies India
+337,Aadhar Housing Finance Limited,AADHARHFC,Small Cap,20746.57,Aadhar Housing Finance
+338,Prime Focus Limited,PFOCUS,Small Cap,20668.42,Prime Focus
+339,Hatsun Agro Products Ltd.,HATSUN,Small Cap,20664.29,Hatsun Agro Products
+340,CreditAccess Grameen Ltd.,CREDITACC,Small Cap,20639.48,CreditAccess Grameen
+341,Kalpataru Projects International Limited,KPIL,Small Cap,20428.82,Kalpataru Projects International
+342,Sagility Limited,SAGILITY,Small Cap,20397.29,Sagility
+343,Bayer CropScience Limited,BAYERCROP,Small Cap,20338.90,Bayer CropScience
+344,EIH Ltd,EIHOTEL,Small Cap,20063.77,EIH
+345,Great Eastern Shipping Co. Ltd.,GESHIP,Small Cap,19974.07,Great Eastern Shipping
+346,RBL Bank Limited,RBLBANK,Small Cap,19961.92,RBL Bank
+347,Acutaas Chemicals Limited,ACUTAAS,Small Cap,19763.52,Acutaas Chemicals
+348,City Union Bank Ltd,CUB,Small Cap,19748.14,City Union Bank
+349,Emami Ltd,EMAMILTD,Small Cap,19562.36,Emami
+350,Gujarat Mineral Development Corporation,GMDCLTD,Small Cap,19358.87,Gujarat Mineral Development Corporation
+351,Data Patterns (India) Limited,DATAPATTNS,Small Cap,19287.06,Data Patterns
+352,Atul Limited,ATUL,Small Cap,19091.53,Atul
+353,Eris Lifesciences Limited,ERIS,Small Cap,19066.97,Eris Lifesciences
+354,Craftsman Automation Limited,CRAFTSMAN,Small Cap,19060.76,Craftsman Automation
+355,Redington Limited,REDINGTON,Small Cap,18990.31,Redington
+356,Neuland Laboratories Limited,NEULANDLAB,Small Cap,18885.15,Neuland Laboratories
+357,R R Kabel Limited,RRKABEL,Small Cap,18745.03,R R Kabel
+358,Urban Company Limited,URBANCO,Small Cap,18716.32,Urban Company
+359,Syngene International Limited,SYNGENE,Small Cap,18675.18,Syngene International
+360,Sarda Energy & Minerals Ltd,SARDAEN,Small Cap,18658.97,Sarda Energy & Minerals
+361,Grindwell Norton Ltd.,GRINDWELL,Small Cap,18578.74,Grindwell Norton
+362,Anant Raj Limited,ANANTRAJ,Small Cap,18561.52,Anant Raj
+363,Tata Chemicals Ltd,TATACHEM,Small Cap,18313.48,Tata Chemicals
+364,Godawari Power and Ispat Ltd.,GPIL,Small Cap,18303.83,Godawari Power and Ispat
+365,Castrol India Ltd,CASTROLIND,Small Cap,18234.25,Castrol India
+366,Sundram Fasteners Ltd.,SUNDRMFAST,Small Cap,18199.92,Sundram Fasteners
+367,National Securities Depository Limited,NSDL,Small Cap,18135.44,National Securities Depository
+368,Computer Age Management Services Limited,CAMS,Small Cap,18104.55,Computer Age Management Services
+369,Chambal Fertilisers & Chemicals Ltd,CHAMBLFERT,Small Cap,18038.23,Chambal Fertilisers & Chemicals
+370,Syrma SGS Technology Limited,SYRMA,Small Cap,17931.52,Syrma SGS Technology
+371,Punjab & Sind Bank,PSB,Small Cap,17921.41,Punjab & Sind Bank
+372,Brigade Enterprises Limited,BRIGADE,Small Cap,17873.60,Brigade Enterprises
+373,Onesource Specialty Pharma Limited,ONESOURCE,Small Cap,17806.56,Onesource Specialty Pharma
+374,Firstsource Solutions Ltd.,FSL,Small Cap,17783.58,Firstsource Solutions
+375,Belrise Industries Limited,BELRISE,Small Cap,17741.11,Belrise Industries
+376,Capri Global Capital Limited,CGCL,Small Cap,17638.36,Capri Global Capital
+377,Jyoti CNC Automation Limited,JYOTICNC,Small Cap,17575.80,Jyoti CNC Automation
+378,Chalet Hotels Limited,CHALET,Small Cap,17505.56,Chalet Hotels
+379,Triveni Turbine Limited,TRITURBINE,Small Cap,17414.26,Triveni Turbine
+380,Natco Pharma Ltd.,NATCOPHARM,Small Cap,17394.81,Natco Pharma
+381,DCM Shriram Limited,DCMSHRIRAM,Small Cap,17387.62,DCM Shriram
+382,Carborundum Universal Ltd.,CARBORUNIV,Small Cap,17340.36,Carborundum Universal
+383,CIE Automotive India Limited,CIEINDIA,Small Cap,17170.64,CIE Automotive India
+384,Emmvee Photovoltaic Power Limited,EMMVEE,Small Cap,17007.51,Emmvee Photovoltaic Power
+385,Ratnamani Metals & Tubes Ltd,RATNAMANI,Small Cap,16870.52,Ratnamani Metals & Tubes
+386,Nava Limited,NAVA,Small Cap,16867.96,Nava
+387,JSW Cement Limited,JSWCEMENT,Small Cap,16777.53,JSW Cement
+388,Kansai Nerolac Paints,KANSAINER,Small Cap,16739.14,Kansai Nerolac Paints
+389,Century Plyboards (India) Ltd.,CENTURYPLY,Small Cap,16734.65,Century Plyboards
+390,Bharat Coking Coal Limited,BHARATCOAL,Small Cap,16718.48,Bharat Coking Coal
+391,IFCI Ltd.,IFCI,Small Cap,16668.68,IFCI
+392,Crompton Greaves Consumer Electricals Limited,CROMPTON,Small Cap,16656.13,Crompton Greaves Consumer Electricals
+393,Inox Wind Limited,INOXWIND,Small Cap,16633.12,Inox Wind
+394,ACME Solar Holdings Limited,ACMESOLAR,Small Cap,16608.63,ACME Solar Holdings
+395,Elgi Equipments Ltd.,ELGIEQUIP,Small Cap,16509.29,Elgi Equipments
+396,Kajaria Ceramics Ltd,KAJARIACER,Small Cap,16444.24,Kajaria Ceramics
+397,Bikaji Foods International Limited,BIKAJI,Small Cap,16436.23,Bikaji Foods International
+398,JSW Holdings Limited,JSWHL,Small Cap,16396.70,JSW Holdings
+399,Vedanta Power Limited,VEDPOWER,Small Cap,16346.49,Vedanta Power
+400,HFCL Limited,HFCL,Small Cap,16316.66,HFCL
+401,KFin Technologies Limited,KFINTECH,Small Cap,16163.62,KFin Technologies
+402,eClerx Services Limited,ECLERX,Small Cap,16097.64,eClerx Services
+403,Granules India Ltd.,GRANULES,Small Cap,16081.77,Granules India
+404,Travel Food Services Limited,TRAVELFOOD,Small Cap,15835.15,Travel Food Services
+405,Aarti Industries Ltd,AARTIIND,Small Cap,15833.51,Aarti Industries
+406,Gujarat State Petronet Ltd.,GSPL,Small Cap,15817.57,Gujarat State Petronet
+407,Avanti Feeds Ltd.,AVANTIFEED,Small Cap,15774.65,Avanti Feeds
+408,LMW Limited,LMW,Small Cap,15766.36,LMW
+409,Vardhman Textiles Limited,VTL,Small Cap,15732.94,Vardhman Textiles
+410,Ventive Hospitality Limited,VENTIVE,Small Cap,15695.01,Ventive Hospitality
+411,Choice International Ltd,CHOICEIN,Small Cap,15539.20,Choice International
+412,Gallantt Ispat Limited,GALLANTT,Small Cap,15531.81,Gallantt Ispat
+413,BASF India Ltd,BASF,Small Cap,15518.88,BASF India
+414,Fractal Analytics Limited,FRACTAL,Small Cap,15452.36,Fractal Analytics
+415,PG Electroplast Limited,PGEL,Small Cap,15406.21,PG Electroplast
+416,KEC International Ltd.,KEC,Small Cap,15299.67,KEC International
+417,Amara Raja Energy & Mobility Limited,ARE&M,Small Cap,15262.00,Amara Raja Energy & Mobility
+418,Central Mine Planning & Design Institute Limited,CMPDI,Small Cap,15235.39,Central Mine Planning & Design Institute
+419,TD Power Systems Ltd,TDPOWERSYS,Small Cap,15202.78,TD Power Systems
+420,Ola Electric Mobility Limited,OLAELEC,Small Cap,15198.03,Ola Electric Mobility
+421,Deepak Fertilizers & Petrochemicals,DEEPAKFERT,Small Cap,15087.51,Deepak Fertilizers & Petrochemicals
+422,Jubilant Pharmova Limited,JUBLPHARMA,Small Cap,14963.99,Jubilant Pharmova
+423,MTAR Technologies Limited,MTARTECH,Small Cap,14936.97,MTAR Technologies
+424,Sobha Limited,SOBHA,Small Cap,14905.99,Sobha
+425,Poly Medicure Ltd,POLYMED,Small Cap,14890.72,Poly Medicure
+426,E.I.D. Parry (India) Ltd.,EIDPARRY,Small Cap,14884.89,E.I.D. Parry
+427,Aditya Birla Real Estate Limited,ABREL,Small Cap,14834.28,Aditya Birla Real Estate
+428,Cohance Lifesciences Limited,COHANCE,Small Cap,14797.83,Cohance Lifesciences
+429,Rubicon Research Limited,RUBICON,Small Cap,14784.10,Rubicon Research
+430,Alembic Pharmaceuticals Limited,APLLTD,Small Cap,14765.41,Alembic Pharmaceuticals
+431,Anupam Rasayan India Limited,ANURAS,Small Cap,14735.88,Anupam Rasayan India
+432,Chennai Petroleum Corporation Ltd.,CHENNPETRO,Small Cap,14703.45,Chennai Petroleum Corporation
+433,Maharashtra Scooters Ltd.,MAHSCOOTER,Small Cap,14682.30,Maharashtra Scooters
+434,Zydus Wellness Limited,ZYDUSWELL,Small Cap,14679.56,Zydus Wellness
+435,International Gemological Institute Limited,IGIL,Small Cap,14586.43,International Gemological Institute
+436,Sammaan Capital Limited,SAMMAANCAP,Small Cap,14549.81,Sammaan Capital
+437,Vinati Organics Ltd.,VINATIORGA,Small Cap,14547.78,Vinati Organics
+438,Devyani International Limited,DEVYANI,Small Cap,14528.34,Devyani International
+439,Allied Blenders and Distillers Limited,ABDL,Small Cap,14513.23,Allied Blenders and Distillers
+440,Sansera Engineering Limited,SANSERA,Small Cap,14502.75,Sansera Engineering
+441,Niva Bupa Health Insurance Company Limited,NIVABUPA,Small Cap,14420.81,Niva Bupa Health Insurance Company
+442,Dr. Agarwal's Health Care Limited,AGARWALEYE,Small Cap,14391.00,Dr. Agarwal's Health Care
+443,Aether Industries Limited,AETHER,Small Cap,14359.50,Aether Industries
+444,BEML Ltd,BEML,Small Cap,14355.90,BEML
+445,JBM Auto Limited,JBMA,Small Cap,14344.07,JBM Auto
+446,Gabriel India Ltd.,GABRIEL,Small Cap,14343.45,Gabriel India
+447,Leela Palaces Hotels & Resorts Limited,THELEELA,Small Cap,14335.80,Leela Palaces Hotels & Resorts
+448,Ceat Ltd.,CEATLTD,Small Cap,14325.30,Ceat
+449,Shriram Pistons & Rings Ltd,SHRIPISTON,Small Cap,14305.23,Shriram Pistons & Rings
+450,Cupid Limited,CUPID,Small Cap,14269.54,Cupid
+451,TBO Tek Limited,TBOTEK,Small Cap,14219.85,TBO Tek
+452,Jain Resource Recycling Limited,JAINREC,Small Cap,14191.27,Jain Resource Recycling
+453,Caplin Point Laboratories Ltd.,CAPLIPOINT,Small Cap,14141.70,Caplin Point Laboratories
+454,CCL Products (India) Ltd.,CCL,Small Cap,14104.04,CCL Products
+455,DOMS Industries Limited,DOMS,Small Cap,14089.01,DOMS Industries
+456,KSB Limited,KSB,Small Cap,14074.26,KSB
+457,Finolex Cables Ltd.,FINCABLES,Small Cap,13979.49,Finolex Cables
+458,V-Guard Industries Ltd.,VGUARD,Small Cap,13959.57,V-Guard Industries
+459,Fine Organic Industries Limited,FINEORG,Small Cap,13894.55,Fine Organic Industries
+460,Sterlite Technologies Limited,STLTECH,Small Cap,13864.03,Sterlite Technologies
+461,Jammu and Kashmir Bank Ltd.,J&KBANK,Small Cap,13681.02,Jammu and Kashmir Bank
+462,IRCON International Ltd,IRCON,Small Cap,13673.65,IRCON International
+463,LT Foods Limited,LTFOODS,Small Cap,13669.08,LT Foods
+464,JSW Dulux Limited,JSWDULUX,Small Cap,13663.76,JSW Dulux
+465,Canara HSBC Life Insurance Company Limited,CANHLIFE,Small Cap,13637.42,Canara HSBC Life Insurance Company
+466,Zen Technologies Ltd.,ZENTEC,Small Cap,13595.37,Zen Technologies
+467,Usha Martin Ltd.,USHAMART,Small Cap,13490.39,Usha Martin
+468,Minda Corporation Limited,MINDACORP,Small Cap,13469.53,Minda Corporation
+469,RRP Semiconductor Limited,RRP,Small Cap,13407.66,RRP Semiconductor
+470,Five-Star Business Finance Ltd.,FIVESTAR,Small Cap,13274.36,Five-Star Business Finance
+471,Jindal Saw Ltd.,JINDALSAW,Small Cap,13267.68,Jindal Saw
+472,Cemindia Projects Limited,CEMPRO,Small Cap,13160.96,Cemindia Projects
+473,Vedanta Oil and Gas Limited,VOGL,Small Cap,13159.17,Vedanta Oil and Gas
+474,Graphite India Ltd.,GRAPHITE,Small Cap,13066.83,Graphite India
+475,Kirloskar Brothers Ltd.,KIRLOSBROS,Small Cap,12987.35,Kirloskar Brothers
+476,Trident Ltd,TRIDENT,Small Cap,12913.15,Trident
+477,Paradeep Phosphates Limited,PARADEEP,Small Cap,12889.69,Paradeep Phosphates
+478,Tega Industries Limited,TEGA,Small Cap,12872.83,Tega Industries
+479,Techno Electric & Engineering Company Limited,TECHNOE,Small Cap,12845.45,Techno Electric & Engineering Company
+480,Zensar Technologies Ltd.,ZENSARTECH,Small Cap,12794.08,Zensar Technologies
+481,Rainbow Children's Medicare Limited,RAINBOW,Small Cap,12775.61,Rainbow Children's Medicare
+482,Aditya Birla Lifestyle Brands Limited,ABLBL,Small Cap,12757.55,Aditya Birla Lifestyle Brands
+483,UTI Asset Management Company Limited,UTIAMC,Small Cap,12745.64,UTI Asset Management Company
+484,Supreme Petrochem Ltd.,SPLPETRO,Small Cap,12700.12,Supreme Petrochem
+485,Aptus Value Housing Finance India Limited,APTUS,Small Cap,12650.31,Aptus Value Housing Finance India
+486,Welspun Living Limited,WELSPUNLIV,Small Cap,12646.91,Welspun Living
+487,IndiaMART InterMESH Limited,INDIAMART,Small Cap,12641.15,IndiaMART InterMESH
+488,JK Tyre & Industries Ltd.,JKTYRE,Small Cap,12633.02,JK Tyre & Industries
+489,Clean Max Enviro Energy Solutions Limited,CLEANMAX,Small Cap,12628.25,Clean Max Enviro Energy Solutions
+490,India Cements Ltd.,INDIACEM,Small Cap,12625.81,India Cements
+491,Brainbees Solutions Limited (FirstCry),FIRSTCRY,Small Cap,12516.48,FirstCry
+492,Blue Dart Express Ltd.,BLUEDART,Small Cap,12473.15,Blue Dart Express
+493,Shipping Corporation Of India Ltd,SCI,Small Cap,12458.91,Shipping Corporation Of India
+494,JM Financial Limited,JMFINANCIL,Small Cap,12453.85,JM Financial
+495,Thangamayil Jewellery Limited,THANGAMAYL,Small Cap,12435.81,Thangamayil Jewellery
+496,Concord Biotech Limited,CONCORDBIO,Small Cap,12377.45,Concord Biotech
+497,NMDC Steel Limited,NSLNISP,Small Cap,12323.16,NMDC Steel
+498,Ingersoll-Rand (India) Ltd.,INGERRAND,Small Cap,12277.05,Ingersoll-Rand
+499,INOX India Limited,INOXINDIA,Small Cap,12255.63,INOX India
+500,Signatureglobal (India) Limited,SIGNATURE,Small Cap,12199.50,Signatureglobal
+501,Jupiter Wagons Limited,JWL,Small Cap,12176.28,Jupiter Wagons
+502,Alivus Life Sciences Limited,ALIVUS,Small Cap,12133.06,Alivus Life Sciences
+503,Engineers India Ltd.,ENGINERSIN,Small Cap,12113.26,Engineers India
+504,Happy Forgings Limited,HAPPYFORGE,Small Cap,12069.64,Happy Forgings
+505,Privi Speciality Chemicals Limited,PRIVISCL,Small Cap,11885.33,Privi Speciality Chemicals
+506,Indegene Limited,INDGN,Small Cap,11882.48,Indegene
+507,Gravita India Limited,GRAVITA,Small Cap,11844.80,Gravita India
+508,Afcons Infrastructure Limited,AFCONS,Small Cap,11829.01,Afcons Infrastructure
+509,SKF India (Industrial) Limited,SKFINDUS,Small Cap,11802.40,SKF India (Industrial)
+510,Can Fin Homes Ltd.,CANFINHOME,Small Cap,11584.87,Can Fin Homes
+511,Azad Engineering Limited,AZAD,Small Cap,11577.39,Azad Engineering
+512,Jaiprakash Power Ventures Limited,JPPOWER,Small Cap,11564.44,Jaiprakash Power Ventures
+513,Nuvoco Vistas Corporation Limited,NUVOCO,Small Cap,11452.76,Nuvoco Vistas Corporation
+514,Home First Finance Company India Limited,HOMEFIRST,Small Cap,11447.60,Home First Finance Company India
+515,Black Box Limited,BBOX,Small Cap,11386.36,Black Box
+516,Indian Energy Exchange Limited,IEX,Small Cap,11334.33,Indian Energy Exchange
+517,Swan Corp Limited,SWANCORP,Small Cap,11276.54,Swan Corp
+518,BLS International Services Ltd,BLS,Small Cap,11248.90,BLS International Services
+519,PCBL Chemical Limited,PCBL,Small Cap,11219.14,PCBL Chemical
+520,Reliance Power Limited,RPOWER,Small Cap,11204.58,Reliance Power
+521,The Bombay Burmah Trading Corporation Ltd.,BBTC,Small Cap,11202.00,Bombay Burmah Trading Corporation
+522,Ujjivan Small Finance Bank Limited,UJJIVANSFB,Small Cap,11186.28,Ujjivan Small Finance Bank
+523,Vijaya Diagnostic Centre Limited,VIJAYA,Small Cap,11145.20,Vijaya Diagnostic Centre
+524,Godrej Agrovet Limited,GODREJAGRO,Small Cap,11132.69,Godrej Agrovet
+525,Lumax Auto Technologies Ltd.,LUMAXTECH,Small Cap,10960.31,Lumax Auto Technologies
+526,Finolex Industries Ltd.,FINPIPE,Small Cap,10884.76,Finolex Industries
+527,HEG Ltd.,HEG,Small Cap,10863.54,HEG
+528,Aequs Limited,AEQUS,Small Cap,10845.97,Aequs
+529,Whirlpool of India Ltd,WHIRLPOOL,Small Cap,10841.65,Whirlpool of India
+530,Mahanagar Gas Limited,MGL,Small Cap,10779.34,Mahanagar Gas
+531,Honasa Consumer Limited,HONASA,Small Cap,10746.65,Honasa Consumer
+532,Edelweiss Financial Services Ltd.,EDELWEISS,Small Cap,10716.50,Edelweiss Financial Services
+533,Shaily Engineering Plastics Ltd.,SHAILY,Small Cap,10706.27,Shaily Engineering Plastics
+534,South Indian Bank Ltd.,SOUTHBANK,Small Cap,10701.97,South Indian Bank
+535,Prudent Corporate Advisory Services Limited,PRUDENT,Small Cap,10682.41,Prudent Corporate Advisory Services
+536,Vedanta Iron and Steel Limited,VISL,Small Cap,10636.79,Vedanta Iron and Steel
+537,AAVAS Financiers Limited,AAVAS,Small Cap,10584.23,AAVAS Financiers
+538,Cyient Limited,CYIENT,Small Cap,10572.38,Cyient
+539,Action Construction Equipments Ltd.,ACE,Small Cap,10555.61,Action Construction Equipments
+540,Vedant Fashions Limited (Manyavar),MANYAVAR,Small Cap,10518.69,Manyavar
+541,BlackBuck Limited,BLACKBUCK,Small Cap,10509.02,BlackBuck
+542,Astra Microwave Products Ltd.,ASTRAMICRO,Small Cap,10460.26,Astra Microwave Products
+543,Tamilnad Mercantile Bank Limited,TMB,Small Cap,10450.92,Tamilnad Mercantile Bank
+544,Intellect Design Arena Limited,INTELLECT,Small Cap,10423.41,Intellect Design Arena
+545,Titagarh Rail Systems Limited,TITAGARH,Small Cap,10359.97,Titagarh Rail Systems
+546,Sandur Manganese & Iron Ores Ltd.,SANDUMA,Small Cap,10354.57,Sandur Manganese & Iron Ores
+547,Arvind Ltd.,ARVIND,Small Cap,10346.13,Arvind
+548,Birlasoft Limited,BSOFT,Small Cap,10342.69,Birlasoft
+549,Jubilant Ingrevia Limited,JUBLINGREA,Small Cap,10325.21,Jubilant Ingrevia
+550,SBFC Finance Limited,SBFC,Small Cap,10303.90,SBFC Finance
+551,Sanofi Consumer Healthcare India Limited,SANOFICONR,Small Cap,10287.17,Sanofi Consumer Healthcare India
+552,Elecon Engineering Co. Ltd.,ELECON,Small Cap,10260.30,Elecon Engineering
+553,Garware Hi-Tech Films Limited,GRWRHITECH,Small Cap,10253.82,Garware Hi-Tech Films
+554,RITES Limited,RITES,Small Cap,10234.08,RITES
+555,Medplus Health Services Limited,MEDPLUS,Small Cap,10223.39,Medplus Health Services
+556,RailTel Corporation of India Limited,RAILTEL,Small Cap,10184.63,RailTel Corporation of India
+557,Metropolis Healthcare Limited,METROPOLIS,Small Cap,10159.89,Metropolis Healthcare
+558,Tilaknagar Industries Ltd,TI,Small Cap,10133.88,Tilaknagar Industries
+559,IIFL Capital Services Limited,IIFLCAPS,Small Cap,10109.94,IIFL Capital Services
+560,Apollo Micro Systems Limited,APOLLO,Small Cap,10077.69,Apollo Micro Systems
+561,Nazara Technologies Limited,NAZARA,Small Cap,9992.23,Nazara Technologies
+562,Swan Defence and Heavy Industries Limited,SWANDEF,Small Cap,9981.85,Swan Defence and Heavy Industries
+563,Atlanta Electricals Limited,ATLANTAELE,Small Cap,9967.99,Atlanta Electricals
+564,Ramkrishna Forgings Ltd.,RKFORGE,Small Cap,9931.88,Ramkrishna Forgings
+565,CarTrade Tech Limited,CARTRADE,Small Cap,9931.78,CarTrade Tech
+566,Corona Remedies Limited,CORONA,Small Cap,9902.55,Corona Remedies
+567,Balrampur Chini Mills Ltd.,BALRAMCHIN,Small Cap,9882.07,Balrampur Chini Mills
+568,Vesuvius India Ltd.,VESUVIUS,Small Cap,9782.68,Vesuvius India
+569,PVR INOX Limited,PVRINOX,Small Cap,9770.01,PVR INOX
+570,Bata India Limited,BATAINDIA,Small Cap,9750.34,Bata India
+571,Waaree Renewable Technologies Limited,WAAREERTL,Small Cap,9723.55,Waaree Renewable Technologies
+572,MMTC Ltd.,MMTC,Small Cap,9578.96,MMTC
+573,Cello World Limited,CELLO,Small Cap,9557.42,Cello World
+574,Eureka Forbes Limited,EUREKAFORB,Small Cap,9547.82,Eureka Forbes
+575,NCC Limited,NCC,Small Cap,9505.10,NCC
+576,Olectra Greentech Limited,OLECTRA,Small Cap,9453.92,Olectra Greentech
+577,Lemon Tree Hotels Limited,LEMONTREE,Small Cap,9448.32,Lemon Tree Hotels
+578,Park Medi World Limited,PARKHOSPS,Small Cap,9162.38,Park Medi World
+579,Voltamp Transformers Limited,VOLTAMP,Small Cap,9041.77,Voltamp Transformers
+580,Strides Pharma Science Limited,STAR,Small Cap,9013.87,Strides Pharma Science
+581,Sharda Cropchem Limited,SHARDACROP,Small Cap,9005.17,Sharda Cropchem
+582,TSF Investments Ltd.,TSFINV,Small Cap,8985.39,TSF Investments
+583,Esab India Ltd.,ESABINDIA,Small Cap,8952.08,Esab India
+584,G R Infraprojects Limited,GRINFRA,Small Cap,8925.48,G R Infraprojects
+585,Procter & Gamble Health Limited,PGHL,Small Cap,8923.84,Procter & Gamble Health
+586,Transformers and Rectifiers (India) Limited,TARIL,Small Cap,8882.66,Transformers and Rectifiers
+587,Time Technoplast Limited,TIMETECHNO,Small Cap,8876.89,Time Technoplast
+588,Sedemac Mechatronics Limited,SEDEMAC,Small Cap,8875.49,Sedemac Mechatronics
+589,Shadowfax Technologies Limited,SHADOWFAX,Small Cap,8874.33,Shadowfax Technologies
+590,Banco Products (India) Ltd.,BANCOINDIA,Small Cap,8849.91,Banco Products
+591,Star Cement Limited,STARCEMENT,Small Cap,8814.23,Star Cement
+592,Marksans Pharma Ltd.,MARKSANS,Small Cap,8790.29,Marksans Pharma
+593,HealthCare Global Enterprises Limited,HCG,Small Cap,8754.95,HealthCare Global Enterprises
+594,Karnataka Bank Ltd.,KTKBANK,Small Cap,8731.27,Karnataka Bank
+595,Genus Power Infrastructures Ltd.,GENUSPOWER,Small Cap,8719.39,Genus Power Infrastructures
+596,ASK Automotive Limited,ASKAUTOLTD,Small Cap,8680.67,ASK Automotive
+597,Lloyds Enterprises Limited,LLOYDSENT,Small Cap,8597.55,Lloyds Enterprises
+598,Viyash Scientific Limited,VIYASH,Small Cap,8593.58,Viyash Scientific
+599,Kirloskar Pneumatic Co. Ltd.,KIRLPNU,Small Cap,8582.67,Kirloskar Pneumatic
+600,Zee Entertainment Enterprises Ltd.,ZEEL,Small Cap,8578.30,Zee Entertainment Enterprises
+601,VA Tech Wabag Limited,WABAG,Small Cap,8569.17,VA Tech Wabag
+602,Amagi Media Labs Limited,AMAGI,Small Cap,8550.14,Amagi Media Labs
+603,Jyothy Labs Limited,JYOTHYLAB,Small Cap,8538.63,Jyothy Labs
+604,Jupiter Life Line Hospitals Limited,JLHL,Small Cap,8479.21,Jupiter Life Line Hospitals
+605,Jayaswal Neco Industries Ltd,JAYNECOIND,Small Cap,8445.10,Jayaswal Neco Industries
+606,Varroc Engineering Limited,VARROC,Small Cap,8434.10,Varroc Engineering
+607,RHI Magnesita India Limited,RHIM,Small Cap,8391.86,RHI Magnesita India
+608,Kama Holdings Limited,KAMAHOLD,Small Cap,8383.09,Kama Holdings
+609,India Shelter Finance Corporation Limited,INDIASHLTR,Small Cap,8363.62,India Shelter Finance Corporation
+610,Tata Teleservices (Maharashtra) Ltd.,TTML,Small Cap,8339.07,Tata Teleservices (Maharashtra)
+611,Safari Industries (India) Ltd.,SAFARI,Small Cap,8331.73,Safari Industries
+612,Triveni Engineering & Industries Ltd,TRIVENI,Small Cap,8328.50,Triveni Engineering & Industries
+613,SKF India Ltd.,SKFINDIA,Small Cap,8317.08,SKF India
+614,Sanofi India Ltd,SANOFI,Small Cap,8307.58,Sanofi India
+615,Manorama Industries Limited,MANORAMA,Small Cap,8290.47,Manorama Industries
+616,Relaxo Footwears Ltd.,RELAXO,Small Cap,8282.60,Relaxo Footwears
+617,Clean Science and Technology Limited,CLEAN,Small Cap,8280.19,Clean Science and Technology
+618,JK Lakshmi Cement Limited,JKLAKSHMI,Small Cap,8279.24,JK Lakshmi Cement
+619,Orkla India Limited,ORKLAINDIA,Small Cap,8266.26,Orkla India
+620,KPI Green Energy Limited,KPIGREEN,Small Cap,8184.07,KPI Green Energy
+621,Elitecon International Limited,ELITECON,Small Cap,8164.51,Elitecon International
+622,Diamond Power Infrastructure Limited,DIACABS,Small Cap,8154.70,Diamond Power Infrastructure
+623,Embassy Developments Limited,EMBDL,Small Cap,8142.38,Embassy Developments
+624,Nesco Ltd,NESCO,Small Cap,8112.26,Nesco
+625,GMR Power and Urban Infra Limited,GMRP&UI,Small Cap,8103.95,GMR Power and Urban Infra
+626,Jeena Sikho Lifecare Limited,JSLL,Small Cap,8092.00,Jeena Sikho Lifecare
+627,Le Travenues Technology Limited (ixigo),IXIGO,Small Cap,8075.49,ixigo
+628,Alkyl Amines Chemicals Ltd.,ALKYLAMINE,Small Cap,7987.12,Alkyl Amines Chemicals
+629,KRBL Ltd.,KRBL,Small Cap,7960.83,KRBL
+630,Akums Drugs and Pharmaceuticals Limited,AKUMS,Small Cap,7952.96,Akums Drugs and Pharmaceuticals
+631,Aditya Birla Fashion and Retail Limited,ABFRL,Small Cap,7890.28,Aditya Birla Fashion and Retail
+632,P N Gadgil Jewellers Limited,PNGJL,Small Cap,7879.70,P N Gadgil Jewellers
+633,Maharashtra Seamless Ltd.,MAHSEAMLES,Small Cap,7835.02,Maharashtra Seamless
+634,Gujarat Pipavav Port Limited,GPPL,Small Cap,7833.96,Gujarat Pipavav Port
+635,Sonata Software Ltd.,SONATSOFTW,Small Cap,7822.44,Sonata Software
+636,Tejas Networks Limited,TEJASNET,Small Cap,7821.73,Tejas Networks
+637,Shilpa Medicare Ltd.,SHILPAMED,Small Cap,7723.65,Shilpa Medicare
+638,Religare Enterprises Ltd,RELIGARE,Small Cap,7694.88,Religare Enterprises
+639,Avalon Technologies Limited,AVALON,Small Cap,7685.74,Avalon Technologies
+640,V2 Retail Limited,V2RETAIL,Small Cap,7650.38,V2 Retail
+641,Equitas Small Finance Bank Limited,EQUITASBNK,Small Cap,7606.76,Equitas Small Finance Bank
+642,Campus Activewear Limited,CAMPUS,Small Cap,7556.52,Campus Activewear
+643,Birla Corporation Ltd.,BIRLACORPN,Small Cap,7548.80,Birla Corporation
+644,Quality Power Electrical Equipments Limited,QPOWER,Small Cap,7539.09,Quality Power Electrical Equipments
+645,Blue Jet Healthcare Limited,BLUEJET,Small Cap,7532.70,Blue Jet Healthcare
+646,Transport Corporation of India Ltd,TCI,Small Cap,7531.15,Transport Corporation of India
+647,Westlife Foodworld Limited,WESTLIFE,Small Cap,7476.80,Westlife Foodworld
+648,Vikram Solar Limited,VIKRAMSOLR,Small Cap,7463.64,Vikram Solar
+649,Fujiyama Power Systems Limited,UTLSOLAR,Small Cap,7461.46,Fujiyama Power Systems
+650,WeWork India Management Limited,WEWORK,Small Cap,7453.36,WeWork India Management
+651,Tips Music Limited,TIPSMUSIC,Small Cap,7446.49,Tips Music
+652,Mahindra Lifespace Developers Ltd.,MAHLIFE,Small Cap,7441.59,Mahindra Lifespace Developers
+653,Lloyds Engineering Works Limited,LLOYDSENGG,Small Cap,7434.62,Lloyds Engineering Works
+654,Sudeep Pharma Limited,SUDEEPPHRM,Small Cap,7428.39,Sudeep Pharma
+655,Newgen Software Technologies Limited,NEWGEN,Small Cap,7418.85,Newgen Software Technologies
+656,RateGain Travel Technologies Limited,RATEGAIN,Small Cap,7399.21,RateGain Travel Technologies
+657,BlueStone Jewellery and Lifestyle Limited,BLUESTONE,Small Cap,7337.62,BlueStone Jewellery and Lifestyle
+658,Pearl Global Industries Limited,PGIL,Small Cap,7324.20,Pearl Global Industries
+659,TTK Prestige Ltd.,TTKPRESTIG,Small Cap,7319.49,TTK Prestige
+660,Indian Metals & Ferro Alloys Limited,IMFA,Small Cap,7285.36,Indian Metals & Ferro Alloys
+661,Power Mech Projects Limited,POWERMECH,Small Cap,7253.02,Power Mech Projects
+662,Dilip Buildcon Limited,DBL,Small Cap,7223.79,Dilip Buildcon
+663,Elantas Beck India Ltd,ELANTAS,Small Cap,7180.96,Elantas Beck India
+664,PC Jeweller Limited,PCJEWELLER,Small Cap,7161.92,PC Jeweller
+665,Bengal & Assam Company Limited,BENGALASM,Small Cap,7144.28,Bengal & Assam Company
+666,Rashtriya Chemicals & Fertilizers Limited,RCF,Small Cap,7099.92,Rashtriya Chemicals & Fertilizers
+667,Saregama India Ltd.,SAREGAMA,Small Cap,7091.55,Saregama India
+668,Kirloskar Ferrous Industries Ltd.,KIRLFER,Small Cap,7089.51,Kirloskar Ferrous Industries
+669,E2E Networks Limited,E2E,Small Cap,7070.22,E2E Networks
+670,Pricol Limited,PRICOLLTD,Small Cap,7068.22,Pricol
+671,Transrail Lighting Limited,TRANSRAILL,Small Cap,7032.38,Transrail Lighting
+672,Yatharth Hospital & Trauma Care Services Limited,YATHARTH,Small Cap,6993.47,Yatharth Hospital & Trauma Care Services
+673,Thyrocare Technologies Limited,THYROCARE,Small Cap,6975.51,Thyrocare Technologies
+674,Archean Chemical Industries Limited,ACI,Small Cap,6971.68,Archean Chemical Industries
+675,Latent View Analytics Limited,LATENTVIEW,Small Cap,6968.33,Latent View Analytics
+676,Shakti Pumps (India) Ltd.,SHAKTIPUMP,Small Cap,6967.53,Shakti Pumps
+677,Gujarat Narmada Valley Fert. Co. Ltd,GNFC,Small Cap,6954.73,Gujarat Narmada Valley Fert
+678,Sudarshan Chemical Industries Ltd.,SUDARSCHEM,Small Cap,6953.49,Sudarshan Chemical Industries
+679,Borosil Renewables Limited,BORORENEW,Small Cap,6942.17,Borosil Renewables
+680,Redtape Limited,REDTAPE,Small Cap,6939.46,Redtape
+681,Mishra Dhatu Nigam Limited,MIDHANI,Small Cap,6938.73,Mishra Dhatu Nigam
+682,Alok Industries Ltd.,ALOKINDS,Small Cap,6887.04,Alok Industries
+683,Axiscades Technologies Limited,AXISCADES,Small Cap,6882.57,Axiscades Technologies
+684,EPL Limited,EPL,Small Cap,6869.47,EPL
+685,Welspun Enterprises Limited,WELENT,Small Cap,6852.32,Welspun Enterprises
+686,CSB Bank Limited,CSBBANK,Small Cap,6849.54,CSB Bank
+687,Sri Lotus Developers and Realty Limited,LOTUSDEV,Small Cap,6844.29,Sri Lotus Developers and Realty
+688,Cera Sanitaryware Ltd.,CERA,Small Cap,6834.94,Cera Sanitaryware
+689,Dynamatic Technologies Ltd.,DYNAMATECH,Small Cap,6819.74,Dynamatic Technologies
+690,ISGEC Heavy Engineering Limited,ISGEC,Small Cap,6757.32,ISGEC Heavy Engineering
+691,Inox Green Energy Services Limited,INOXGREEN,Small Cap,6752.03,Inox Green Energy Services
+692,Gujarat Ambuja Exports Ltd.,GAEL,Small Cap,6720.72,Gujarat Ambuja Exports
+693,Dodla Dairy Limited,DODLA,Small Cap,6719.46,Dodla Dairy
+694,Gujarat State Fertilizers & Chem. Ltd,GSFC,Small Cap,6709.93,Gujarat State Fertilizers & Chem
+695,Kalpataru Limited,KALPATARU,Small Cap,6700.07,Kalpataru
+696,Kwality Wall's (India) Limited,KWIL,Small Cap,6634.48,Kwality Wall's
+697,Aditya Vision Limited,AVL,Small Cap,6621.38,Aditya Vision
+698,Max Estates Limited,MAXESTATES,Small Cap,6576.76,Max Estates
+699,Galaxy Surfactants Limited,GALAXYSURF,Small Cap,6523.77,Galaxy Surfactants
+700,Ethos Limited,ETHOSLTD,Small Cap,6522.19,Ethos
+701,Shreeji Shipping Global Limited,SHREEJISPG,Small Cap,6478.91,Shreeji Shipping Global
+702,Garware Technical Fibres Limited,GARFIBRES,Small Cap,6467.42,Garware Technical Fibres
+703,Tanla Platforms Limited,TANLA,Small Cap,6467.31,Tanla Platforms
+704,Powerica Ltd.,POWERICA,Small Cap,6393.20,Powerica
+705,Aarti Pharmalabs Limited,AARTIPHARM,Small Cap,6372.03,Aarti Pharmalabs
+706,Jai Balaji Industries Limited,JAIBALAJI,Small Cap,6326.58,Jai Balaji Industries
+707,Prism Johnson Limited,PRSMJOHNSN,Small Cap,6310.84,Prism Johnson
+708,MOIL Limited,MOIL,Small Cap,6308.81,MOIL
+709,India Glycols Ltd,INDIAGLYCO,Small Cap,6298.94,India Glycols
+710,Paras Defence and Space Technologies Limited,PARAS,Small Cap,6257.23,Paras Defence and Space Technologies
+711,Sheela Foam Limited,SFL,Small Cap,6254.94,Sheela Foam
+712,Kingfa Science & Technology (India) Ltd,KINGFA,Small Cap,6243.24,Kingfa Science & Technology
+713,Sky Gold And Diamonds Limited,SKYGOLD,Small Cap,6218.78,Sky Gold And Diamonds
+714,Praj Industries Ltd.,PRAJIND,Small Cap,6179.20,Praj Industries
+715,Mrs. Bectors Food Specialities Limited,BECTORFOOD,Small Cap,6118.80,Mrs. Bectors Food Specialities
+716,Precision Wires India Ltd.,PRECWIRE,Small Cap,6108.55,Precision Wires India
+717,Ashapura Minechem Ltd,ASHAPURMIN,Small Cap,6101.15,Ashapura Minechem
+718,KRN Heat Exchanger and Refrigeration Limited,KRN,Small Cap,6098.00,KRN Heat Exchanger and Refrigeration
+719,FDC Ltd.,FDC,Small Cap,6091.36,FDC
+720,Sapphire Foods India Limited,SAPPHIRE,Small Cap,6064.89,Sapphire Foods India
+721,Arvind Fashions Limited,ARVINDFASN,Small Cap,6054.26,Arvind Fashions
+722,Hindustan Foods Ltd.,HNDFDS,Small Cap,6033.07,Hindustan Foods
+723,Greenlam Industries Ltd,GREENLAM,Small Cap,6019.86,Greenlam Industries
+724,SG Mart Limited,SGMART,Small Cap,6009.55,SG Mart
+725,Valor Estate Limited,DBREALTY,Small Cap,6009.18,Valor Estate
+726,Suprajit Engineering Ltd.,SUPRAJIT,Small Cap,5982.47,Suprajit Engineering
+727,AJAX Engineering Limited,AJAXENGG,Small Cap,5972.64,AJAX Engineering
+728,Kovai Medical Center & Hospital Ltd,KOVAI,Small Cap,5965.41,Kovai Medical Center & Hospital
+729,JK Paper Ltd.,JKPAPER,Small Cap,5953.48,JK Paper
+730,DCB Bank Limited,DCBBANK,Small Cap,5881.21,DCB Bank
+731,SML Mahindra Limited,SMLMAH,Small Cap,5853.48,SML Mahindra
+732,Happiest Minds Technologies Limited,HAPPSTMNDS,Small Cap,5829.69,Happiest Minds Technologies
+733,Supriya Lifescience Limited,SUPRIYA,Small Cap,5817.80,Supriya Lifescience
+734,Fiem Industries Limited,FIEMIND,Small Cap,5813.05,Fiem Industries
+735,S.J.S. Enterprises Limited,SJS,Small Cap,5809.57,S.J.S. Enterprises
+736,C.E. Info Systems Limited (MapmyIndia),MAPMYINDIA,Small Cap,5781.29,MapmyIndia
+737,Ganesh Housing Limited,GANESHHOU,Small Cap,5773.08,Ganesh Housing
+738,Gokul Agro Resources Ltd,GOKULAGRO,Small Cap,5770.90,Gokul Agro Resources
+739,Nephrocare Health Services Limited,NEPHROPLUS,Small Cap,5745.33,Nephrocare Health Services
+740,MAS Financial Services Limited,MASFIN,Small Cap,5723.01,MAS Financial Services
+741,Piccadily Agro Industries Ltd.,PICCADIL,Small Cap,5695.56,Piccadily Agro Industries
+742,Indo Count Industries Ltd,ICIL,Small Cap,5672.42,Indo Count Industries
+743,Bajaj Consumer Care Limited,BAJAJCON,Small Cap,5609.01,Bajaj Consumer Care
+744,L.G. Balkrishnan & Bros. Ltd.,LGBBROSLTD,Small Cap,5496.60,L.G. Balkrishnan & Bros
+745,Ahluwalia Contracts (India) Ltd,AHLUCONT,Small Cap,5491.85,Ahluwalia Contracts
+746,Fedbank Financial Services Limited,FEDFINA,Small Cap,5478.79,Fedbank Financial Services
+747,Symphony Limited,SYMPHONY,Small Cap,5467.36,Symphony
+748,PNC Infratech Limited,PNCINFRA,Small Cap,5446.39,PNC Infratech
+749,Ion Exchange (India) Ltd,IONEXCHANG,Small Cap,5446.07,Ion Exchange
+750,CMR Green Technologies Limited,CMRGREEN,Small Cap,5430.01,CMR Green Technologies
+751,Ceigall India Limited,CEIGALL,Small Cap,5398.55,Ceigall India
+752,Balu Forge Industries Limited,BALUFORGE,Small Cap,5388.54,Balu Forge Industries
+753,Kennametal India Limited,KENNAMET,Small Cap,5383.38,Kennametal India
+754,Keystone Realtors Limited,RUSTOMJEE,Small Cap,5380.01,Keystone Realtors
+755,Saatvik Green Energy Limited,SAATVIKGL,Small Cap,5356.37,Saatvik Green Energy
+756,ICRA Limited,ICRA,Small Cap,5346.10,ICRA
+757,Mastek Limited,MASTEK,Small Cap,5331.17,Mastek
+758,Senco Gold Limited,SENCO,Small Cap,5328.49,Senco Gold
+759,Network 18 Media & Investments Limited,NETWORK18,Small Cap,5321.92,Network 18 Media & Investments
+760,Shree Renuka Sugars Ltd.,RENUKA,Small Cap,5310.17,Shree Renuka Sugars
+761,Technocraft Industries (India) Ltd.,TIIL,Small Cap,5306.25,Technocraft Industries
+762,Mahindra Holidays & Resorts India Limited,MHRIL,Small Cap,5294.32,Mahindra Holidays & Resorts India
+763,PTC India Ltd,PTC,Small Cap,5282.29,PTC India
+764,Hindustan Construction Co. Ltd.,HCC,Small Cap,5234.26,Hindustan Construction
+765,AvenuesAI Limited,CCAVENUE,Small Cap,5229.46,AvenuesAI
+766,Surya Roshni Ltd.,SURYAROSNI,Small Cap,5226.18,Surya Roshni
+767,Midwest Gold Ltd,MIDWEST,Small Cap,5170.60,Midwest Gold
+768,Sunflag Iron & Steel Co. Ltd.,SUNFLAG,Small Cap,5165.32,Sunflag Iron & Steel
+769,Raymond Lifestyle Limited,RAYMONDLSL,Small Cap,5149.86,Raymond Lifestyle
+770,Wakefit Innovations Limited,WAKEFIT,Small Cap,5147.60,Wakefit Innovations
+771,Puravankara Limited,PURVA,Small Cap,5106.42,Puravankara
+772,Sunteck Realty Ltd,SUNTECK,Small Cap,5102.87,Sunteck Realty
+773,Canara Robeco Asset Management Company Limited,CRAMC,Small Cap,5083.82,Canara Robeco Asset Management Company
+774,Pilani Investment And Industries Corporation Limited,PILANIINVS,Small Cap,5080.80,Pilani Investment And Industries Corporation
+775,Thomas Cook (India) Ltd.,THOMASCOOK,Small Cap,5048.61,Thomas Cook
+776,Entero Healthcare Solutions Limited,ENTERO,Small Cap,5044.11,Entero Healthcare Solutions
+777,CMS Info Systems Limited,CMSINFO,Small Cap,5039.59,CMS Info Systems
+778,Sun Pharma Advanced Research Company Ltd.,SPARC,Small Cap,5035.89,Sun Pharma Advanced Research Company
+779,Jamna Auto Industries Ltd.,JAMNAAUTO,Small Cap,5035.20,Jamna Auto Industries
+780,Gulf Oil Lubricants India Limited,GULFOILLUB,Small Cap,5018.87,Gulf Oil Lubricants India
+781,Rain Industries Limited,RAIN,Small Cap,5015.84,Rain Industries
+782,Lumax Industries Ltd.,LUMAXIND,Small Cap,5012.98,Lumax Industries
+783,Gokaldas Exports Ltd,GOKEX,Small Cap,5009.98,Gokaldas Exports
+784,Smartworks Coworking Spaces Limited,SMARTWORKS,Small Cap,5006.34,Smartworks Coworking Spaces
+785,TVS Supply Chain Solutions Limited,TVSSCS,Small Cap,4991.99,TVS Supply Chain Solutions
+786,Subros Ltd.,SUBROS,Small Cap,4978.81,Subros
+787,V-Mart Retail Limited,VMART,Small Cap,4965.15,V-Mart Retail
+788,Rallis India Ltd,RALLIS,Small Cap,4942.11,Rallis India
+789,Just Dial Limited,JUSTDIAL,Small Cap,4924.57,Just Dial
+790,Sharda Motor Industries Ltd,SHARDAMOTR,Small Cap,4916.91,Sharda Motor Industries
+791,SIS Limited,SIS,Small Cap,4889.75,SIS
+792,Nirlon Limited,NIRLON,Small Cap,4887.35,Nirlon
+793,Aurionpro Solutions Ltd.,AURIONPRO,Small Cap,4861.91,Aurionpro Solutions
+794,CARE Ratings Limited,CARERATING,Small Cap,4861.57,CARE Ratings
+795,RattanIndia Power Limited,RTNPOWER,Small Cap,4824.19,RattanIndia Power
+796,Skipper Limited,SKIPPER,Small Cap,4816.25,Skipper
+797,Midwest Limited,MIDWESTLTD,Small Cap,4805.20,Midwest
+798,Dhanuka Agritech Ltd.,DHANUKA,Small Cap,4804.14,Dhanuka Agritech
+799,Unimech Aerospace and Manufacturing Limited,UNIMECH,Small Cap,4776.34,Unimech Aerospace and Manufacturing
+800,V.I.P. Industries Ltd.,VIPIND,Small Cap,4774.96,V.I.P. Industries
+801,Juniper Hotels Limited,JUNIPER,Small Cap,4774.61,Juniper Hotels
+802,IFB Industries Limited,IFBIND,Small Cap,4762.66,IFB Industries
+803,Electrosteel Castings Ltd.,ELECTCAST,Small Cap,4718.39,Electrosteel Castings
+804,Omnitech Engineering Limited,OMNI,Small Cap,4692.78,Omnitech Engineering
+805,RattanIndia Enterprises Limited,RTNINDIA,Small Cap,4681.55,RattanIndia Enterprises
+806,Suven Life Sciences Ltd.,SUVEN,Small Cap,4673.56,Suven Life Sciences
+807,Epigral Limited,EPIGRAL,Small Cap,4655.45,Epigral
+808,India Tourism Development Corporation,ITDC,Small Cap,4650.95,India Tourism Development Corporation
+809,Shilchar Technologies Ltd.,SHILCTECH,Small Cap,4621.96,Shilchar Technologies
+810,Sterling and Wilson Renewable Energy Limited,SWSOLAR,Small Cap,4619.16,Sterling and Wilson Renewable Energy
+811,Responsive Industries Ltd,RESPONIND,Small Cap,4566.28,Responsive Industries
+812,Indigo Paints Limited,INDIGOPNTS,Small Cap,4552.31,Indigo Paints
+813,Sital Leasing And Finance Limited,SITAL,Small Cap,4543.06,Sital Leasing And Finance
+814,V.S.T. Tillers Tractors Ltd.,VSTTILLERS,Small Cap,4523.10,V.S.T. Tillers Tractors
+815,Bannari Amman Sugars Ltd.,BANARISUG,Small Cap,4520.62,Bannari Amman Sugars
+816,Kaveri Seed Company Ltd,KSCL,Small Cap,4516.53,Kaveri Seed Company
+817,VRL Logistics Limited,VRLLOG,Small Cap,4509.30,VRL Logistics
+818,Swaraj Engines Ltd.,SWARAJENG,Small Cap,4493.79,Swaraj Engines
+819,Bansal Wire Industries Limited,BANSALWIRE,Small Cap,4485.42,Bansal Wire Industries
+820,GHCL Ltd.,GHCL,Small Cap,4481.92,GHCL
+821,Balaji Amines Ltd.,BALAMINES,Small Cap,4434.09,Balaji Amines
+822,Texmaco Rail & Engineering Limited,TEXRAIL,Small Cap,4432.92,Texmaco Rail & Engineering
+823,Knowledge Marine & Engineering Works Limited,KMEW,Small Cap,4418.84,Knowledge Marine & Engineering Works
+824,Man Infraconstruction Limited,MANINFRA,Small Cap,4409.16,Man Infraconstruction
+825,Datamatics Global Services Limited,DATAMATICS,Small Cap,4401.56,Datamatics Global Services
+826,PDS Limited,PDSL,Small Cap,4383.82,PDS
+827,Jana Small Finance Bank Limited,JSFB,Small Cap,4364.53,Jana Small Finance Bank
+828,Innova Captab Limited,INNOVACAP,Small Cap,4362.29,Innova Captab
+829,Oswal Pumps Limited,OSWALPUMPS,Small Cap,4351.71,Oswal Pumps
+830,Capillary Technologies India Limited,CAPILLARY,Small Cap,4342.18,Capillary Technologies India
+831,GNG Electronics Limited,EBGNG,Small Cap,4336.41,GNG Electronics
+832,Bajaj Electricals Ltd.,BAJAJELEC,Small Cap,4324.01,Bajaj Electricals
+833,Madhya Bharat Agro Products Ltd.,MBAPL,Small Cap,4309.01,Madhya Bharat Agro Products
+834,OnEMI Technology Solutions Limited (Kissht),KISSHT,Small Cap,4306.58,Kissht
+835,ASM Technologies Ltd.,ASMTEC,Small Cap,4286.41,ASM Technologies
+836,NIIT Learning Systems Limited,NIITMTS,Small Cap,4264.54,NIIT Learning Systems
+837,TANFAC Industries Ltd.,TANFACIND,Small Cap,4258.40,TANFAC Industries
+838,Zota Health Care Ltd.,ZOTA,Small Cap,4253.26,Zota Health Care
+839,Gujarat Alkalis & Chemicals Ltd.,GUJALKALI,Small Cap,4249.04,Gujarat Alkalis & Chemicals
+840,Northern Arc Capital Ltd.,NORTHARC,Small Cap,4216.61,Northern Arc Capital
+841,Senores Pharmaceuticals Limited,SENORES,Small Cap,4187.09,Senores Pharmaceuticals
+842,Goldiam International Ltd.,GOLDIAM,Small Cap,4183.31,Goldiam International
+843,Centum Electronics Ltd,CENTUM,Small Cap,4160.30,Centum Electronics
+844,Seshaasai Technologies Limited,STYL,Small Cap,4160.15,Seshaasai Technologies
+845,Stylam Industries Limited,STYLAMIND,Small Cap,4140.96,Stylam Industries
+846,TARC Limited,TARC,Small Cap,4135.10,TARC
+847,VST Industries Ltd.,VSTIND,Small Cap,4119.97,VST Industries
+848,GMM Pfaudler Ltd.,GMMPFAUDLR,Small Cap,4059.30,GMM Pfaudler
+849,Avantel Limited,AVANTEL,Small Cap,4051.60,Avantel
+850,WPIL Ltd,WPIL,Small Cap,4027.87,WPIL
+851,Turtlemint Fintech Solutions Limited,TURTLEMINT,Small Cap,4003.22,Turtlemint Fintech Solutions
+852,AGI Infra Limited,AGIIL,Small Cap,4001.63,AGI Infra
+853,Electronics Mart India Limited,EMIL,Small Cap,3997.82,Electronics Mart India
+854,Hawkins Cooker Ltd.,HAWKINCOOK,Small Cap,3980.98,Hawkins Cooker
+855,Goodluck India Limited,GOODLUCK,Small Cap,3972.12,Goodluck India
+856,Neogen Chemicals Limited,NEOGEN,Small Cap,3968.26,Neogen Chemicals
+857,Laxmi Organic Industries Limited,LXCHEM,Small Cap,3952.79,Laxmi Organic Industries
+858,Dhenu Buildcon Infra Limited,DHENUBUILD,Small Cap,3948.36,Dhenu Buildcon Infra
+859,D.B. Corp Limited,DBCORP,Small Cap,3916.36,D.B. Corp
+860,J. Kumar Infraprojects Limited,JKIL,Small Cap,3907.49,J. Kumar Infraprojects
+861,Artemis Medicare Services Limited,ARTEMISMED,Small Cap,3906.15,Artemis Medicare Services
+862,Reliance Infrastructure Ltd,RELINFRA,Small Cap,3902.04,Reliance Infrastructure
+863,AGI Greenpac Limited,AGI,Small Cap,3901.14,AGI Greenpac
+864,Crizac Limited,CRIZAC,Small Cap,3900.32,Crizac
+865,Chemplast Sanmar Limited,CHEMPLASTS,Small Cap,3884.65,Chemplast Sanmar
+866,Hemisphere Properties India Limited,HEMIPROP,Small Cap,3878.10,Hemisphere Properties India
+867,Greaves Cotton Ltd.,GREAVESCOT,Small Cap,3875.42,Greaves Cotton
+868,H.G. Infra Engineering Limited,HGINFRA,Small Cap,3866.62,H.G. Infra Engineering
+869,Pondy Oxides & Chemicals Limited,POCL,Small Cap,3852.02,Pondy Oxides & Chemicals
+870,eMudhra Limited,EMUDHRA,Small Cap,3840.14,eMudhra
+871,The Anup Engineering Ltd,ANUP,Small Cap,3826.90,Anup Engineering
+872,Paisalo Digital Limited,PAISALO,Small Cap,3823.54,Paisalo Digital
+873,Pace Digitek Limited,PACEDIGITK,Small Cap,3823.02,Pace Digitek
+874,Restaurant Brands Asia Limited,RBA,Small Cap,3821.80,Restaurant Brands Asia
+875,Sigma Advanced Systems Limited,SIGMAADV,Small Cap,3821.37,Sigma Advanced Systems
+876,Aeroflex Industries Limited,AEROFLEX,Small Cap,3804.83,Aeroflex Industries
+877,Rajesh Exports Ltd.,RAJESHEXPO,Small Cap,3776.91,Rajesh Exports
+878,National Fertilizers Ltd.,NFL,Small Cap,3771.43,National Fertilizers
+879,Ashoka Buildcon Limited,ASHOKA,Small Cap,3770.36,Ashoka Buildcon
+880,MosChip Technologies Limited,MOSCHIP,Small Cap,3768.93,MosChip Technologies
+881,Orient Electric Limited,ORIENTELEC,Small Cap,3765.71,Orient Electric
+882,CIAN Agro Industries & Infrastructure Limited,CIANAGRO,Small Cap,3756.12,CIAN Agro Industries & Infrastructure
+883,Raghav Productivity Enhancers Limited,RPEL,Small Cap,3749.11,Raghav Productivity Enhancers
+884,JTEKT India Limited,JTEKTINDIA,Small Cap,3739.23,JTEKT India
+885,Vaibhav Global Ltd,VAIBHAVGBL,Small Cap,3736.40,Vaibhav Global
+886,Gujarat Themis Biosyn Ltd.,GUJTHEM,Small Cap,3733.23,Gujarat Themis Biosyn
+887,Shoppers Stop Ltd,SHOPERSTOP,Small Cap,3724.92,Shoppers Stop
+888,KNR Constructions Limited,KNRCON,Small Cap,3720.41,KNR Constructions
+889,GE Power India Limited,GVPIL,Small Cap,3703.26,GE Power India
+890,Trualt Bioenergy Limited,TRUALT,Small Cap,3694.98,Trualt Bioenergy
+891,TechNVision Ventures Limited,TECHNVISN,Small Cap,3694.17,TechNVision Ventures
+892,Bosch Home Comfort India Limited,BOSCH-HCIL,Small Cap,3692.02,Bosch Home Comfort India
+893,Vishnu Chemicals Limited,VISHNU,Small Cap,3691.87,Vishnu Chemicals
+894,Websol Energy System Limited,WEBELSOLAR,Small Cap,3659.13,Websol Energy System
+895,Foseco India Ltd,FOSECOIND,Small Cap,3658.22,Foseco India
+896,NACL Industries Limited,NACLIND,Small Cap,3657.45,NACL Industries
+897,Rolex Rings Limited,ROLEXRINGS,Small Cap,3647.16,Rolex Rings
+898,Styrenix Performance Materials Limited,STYRENIX,Small Cap,3646.78,Styrenix Performance Materials
+899,Indraprastha Medical Corporation Ltd,INDRAMEDCO,Small Cap,3645.33,Indraprastha Medical Corporation
+900,Mahindra Logistics Limited,MAHLOG,Small Cap,3642.96,Mahindra Logistics
+901,Gopal Snacks Limited,GOPAL,Small Cap,3641.12,Gopal Snacks
+902,Cigniti Technologies Ltd,CIGNITITEC,Small Cap,3636.56,Cigniti Technologies
+903,Optiemus Infracom Limited,OPTIEMUS,Small Cap,3629.30,Optiemus Infracom
+904,KSH International Limited,KSHINTL,Small Cap,3621.63,KSH International
+905,Sindhu Trade Links Limited,SINDHUTRAD,Small Cap,3615.30,Sindhu Trade Links
+906,Samhi Hotels Limited,SAMHI,Small Cap,3613.22,Samhi Hotels
+907,Bondada Engineering Limited,BONDADA,Small Cap,3610.07,Bondada Engineering
+908,Ellenbarrie Industrial Gases Limited,ELLEN,Small Cap,3609.42,Ellenbarrie Industrial Gases
+909,HeidelbergCement India Limited,HEIDELBERG,Small Cap,3607.81,HeidelbergCement India
+910,Indiabulls Limited,IBULLSLTD,Small Cap,3581.32,Indiabulls
+911,IndiQube Spaces Limited,INDIQUBE,Small Cap,3572.29,IndiQube Spaces
+912,Advanced Enzyme Technologies Limited,ADVENZYMES,Small Cap,3556.10,Advanced Enzyme Technologies
+913,Seamec Ltd,SEAMECLTD,Small Cap,3553.54,Seamec
+914,Sanathan Textiles Limited,SANATHAN,Small Cap,3552.51,Sanathan Textiles
+915,R Systems International Limited,RSYSTEMS,Small Cap,3535.19,R Systems International
+916,Krishana Phoschem Ltd.,KRISHANA,Small Cap,3513.78,Krishana Phoschem
+917,Ujaas Energy Limited,UEL,Small Cap,3495.93,Ujaas Energy
+918,Harsha Engineers International Limited,HARSHA,Small Cap,3491.74,Harsha Engineers International
+919,Orchid Pharma Limited,ORCHPHARMA,Small Cap,3489.96,Orchid Pharma
+920,SMS Pharmaceuticals Ltd,SMSPHARMA,Small Cap,3487.54,SMS Pharmaceuticals
+921,Vadilal Industries Ltd.,VADILALIND,Small Cap,3483.17,Vadilal Industries
+922,Refex Industries Limited,REFEX,Small Cap,3473.07,Refex Industries
+923,RPG Life Sciences Limited,RPGLIFE,Small Cap,3466.99,RPG Life Sciences
+924,Lux Industries Limited,LUXIND,Small Cap,3460.72,Lux Industries
+925,Shanthi Gears Ltd.,SHANTIGEAR,Small Cap,3454.14,Shanthi Gears
+926,IndoStar Capital Finance Limited,INDOSTAR,Small Cap,3446.01,IndoStar Capital Finance
+927,Anand Rathi Share and Stock Brokers Limited,ARSSBL,Small Cap,3442.50,Anand Rathi Share and Stock Brokers
+928,Timex Group India Ltd,TIMEX,Small Cap,3420.92,Timex Group India
+929,Colab Platforms Limited,COLAB,Small Cap,3402.59,Colab Platforms
+930,Aarti Drugs Limited,AARTIDRUGS,Small Cap,3391.05,Aarti Drugs
+931,Man Industries (India) Ltd,MANINDS,Small Cap,3387.59,Man Industries
+932,Kesar India Limited,KESAR,Small Cap,3381.25,Kesar India
+933,Route Mobile Limited,ROUTE,Small Cap,3374.25,Route Mobile
+934,Kitex Garments Ltd.,KITEX,Small Cap,3347.37,Kitex Garments
+935,MSTC Limited,MSTCLTD,Small Cap,3336.43,MSTC
+936,Indo Thai Securities Limited,INDOTHAI,Small Cap,3314.30,Indo Thai Securities
+937,Zaggle Prepaid Ocean Services Limited,ZAGGLE,Small Cap,3310.76,Zaggle Prepaid Ocean Services
+938,Ashiana Housing Limited,ASHIANA,Small Cap,3307.25,Ashiana Housing
+939,Sandhar Technologies Limited,SANDHAR,Small Cap,3304.90,Sandhar Technologies
+940,Ram Ratna Wires Ltd.,RAMRAT,Small Cap,3301.21,Ram Ratna Wires
+941,Kalyani Steels Ltd,KSL,Small Cap,3284.06,Kalyani Steels
+942,Pitti Engineering Limited,PITTIENG,Small Cap,3282.19,Pitti Engineering
+943,Steel Strips & Wheels Ltd,SSWL,Small Cap,3278.05,Steel Strips & Wheels
+944,Kirloskar Industries Ltd,KIRLOSIND,Small Cap,3277.44,Kirloskar Industries
+945,Tourism Finance Corpn. Of India Ltd,TFCILTD,Small Cap,3270.18,Tourism Finance Corpn. Of India
+946,Raymond Realty Limited,RAYMONDREL,Small Cap,3262.12,Raymond Realty
+947,Ramky Infrastructure Limited,RAMKY,Small Cap,3257.00,Ramky Infrastructure
+948,Heritage Foods Limited,HERITGFOOD,Small Cap,3248.18,Heritage Foods
+949,Flair Writing Industries Limited,FLAIR,Small Cap,3227.45,Flair Writing Industries
+950,Aye Finance Limited,AYE,Small Cap,3223.82,Aye Finance
+951,Interarch Building Solutions Limited,INTERARCH,Small Cap,3217.42,Interarch Building Solutions
+952,Enviro Infra Engineers Limited,EIEL,Small Cap,3212.40,Enviro Infra Engineers
+953,Wonderla Holidays Limited,WONDERLA,Small Cap,3199.03,Wonderla Holidays
+954,Kolte-Patil Developers Ltd,KOLTEPATIL,Small Cap,3198.88,Kolte-Patil Developers
+955,Navneet Education Limited,NAVNETEDUL,Small Cap,3162.72,Navneet Education
+956,Fineotex Chemical Limited,FCL,Small Cap,3155.26,Fineotex Chemical
+957,Uflex Limited,UFLEX,Small Cap,3150.22,Uflex
+958,Grauer & Weil (India) Ltd.,GRAUWEIL,Small Cap,3132.03,Grauer & Weil
+959,Gufic BioSciences Ltd.,GUFICBIO,Small Cap,3116.17,Gufic BioSciences
+960,Shivalik Bimetal Controls Ltd.,SBCL,Small Cap,3092.08,Shivalik Bimetal Controls
+961,PSP Projects Limited,PSPPROJECT,Small Cap,3088.37,PSP Projects
+962,Quess Corp Limited,QUESS,Small Cap,3088.30,Quess Corp
+963,Marathon Nextgen Realty Ltd,MARATHON,Small Cap,3087.78,Marathon Nextgen Realty
+964,Bajaj Hindusthan Sugar Limited,BAJAJHIND,Small Cap,3071.68,Bajaj Hindusthan Sugar
+965,Rossell Techsys Limited,ROSSTECH,Small Cap,3067.32,Rossell Techsys
+966,Muthoot Microfin Limited,MUTHOOTMF,Small Cap,3061.35,Muthoot Microfin
+967,Share India Securities Limited,SHAREINDIA,Small Cap,3056.46,Share India Securities
+968,Sambhv Steel Tubes Limited,SAMBHV,Small Cap,3031.79,Sambhv Steel Tubes
+969,KDDL Ltd,KDDL,Small Cap,3031.25,KDDL
+970,Balmer Lawrie & Co. Ltd.,BALMLAWRIE,Small Cap,3026.65,Balmer Lawrie
+971,Orient Cement Limited,ORIENTCEM,Small Cap,3015.29,Orient Cement
+972,Carraro India Limited,CARRARO,Small Cap,3008.55,Carraro India
+973,Greenply Industries Ltd,GREENPLY,Small Cap,3000.40,Greenply Industries
+974,TVS Srichakra Ltd.,TVSSRICHAK,Small Cap,2990.41,TVS Srichakra
+975,Cyient DLM Limited,CYIENTDLM,Small Cap,2986.01,Cyient DLM
+976,West Coast Paper Mills Limited,WSTCSTPAPR,Small Cap,2984.35,West Coast Paper Mills
+977,Bharat Bijlee Ltd.,BBL,Small Cap,2981.69,Bharat Bijlee
+978,Hubtown Limited,HUBTOWN,Small Cap,2974.85,Hubtown
+979,Dishman Carbogen Amcis Limited,DCAL,Small Cap,2968.91,Dishman Carbogen Amcis
+980,Bhagiradha Chemicals and Industries,BHAGCHEM,Small Cap,2957.62,Bhagiradha Chemicals and Industries
+981,EFC (I) Limited,EFCIL,Small Cap,2951.51,EFC
+982,Raymond Limited,RAYMOND,Small Cap,2950.00,Raymond
+983,Nalwa Sons Investment Ltd,NSIL,Small Cap,2949.85,Nalwa Sons Investment
+984,Rashi Peripherals Limited,RPTECH,Small Cap,2947.13,Rashi Peripherals
+985,63 Moons Technologies Limited,63MOONS,Small Cap,2937.92,63 Moons Technologies
+986,NRB Bearings Ltd.,NRBBEARING,Small Cap,2930.33,NRB Bearings
+987,MPS Limited,MPSLTD,Small Cap,2930.20,MPS
+988,Sundaram-Clayton Limited,SUNCLAY,Small Cap,2929.91,Sundaram-Clayton
+989,Shanti Educational Initiatives Limited,SEIL,Small Cap,2914.90,Shanti Educational Initiatives
+990,Borosil Limited,BOROLTD,Small Cap,2911.59,Borosil
+991,Premier Explosives Ltd.,PREMEXPLN,Small Cap,2910.22,Premier Explosives
+992,Maithan Alloys Limited,MAITHANALL,Small Cap,2905.26,Maithan Alloys
+993,Universal Cables Ltd.,UNIVCABLES,Small Cap,2903.60,Universal Cables
+994,Kewal Kiran Clothing Ltd.,KKCL,Small Cap,2897.29,Kewal Kiran Clothing
+995,Marine Electricals (India) Ltd.,MARINE,Small Cap,2893.44,Marine Electricals
+996,Gateway Distriparks Limited,GATEWAY,Small Cap,2871.44,Gateway Distriparks
+997,Hind Rectifiers Ltd.,HIRECT,Small Cap,2866.54,Hind Rectifiers
+998,John Cockerill India Limited,COCKERILL,Small Cap,2861.67,John Cockerill India
+999,Tatva Chintan Pharma Chem Limited,TATVA,Small Cap,2849.11,Tatva Chintan Pharma Chem
+1000,Bliss GVS Pharma Limited,BLISSGVS,Small Cap,2840.34,Bliss GVS Pharma
