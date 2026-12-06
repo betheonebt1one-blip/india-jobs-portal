@@ -4,7 +4,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 3,Bharti Airtel Ltd.,Large Cap,https://bhartiairtelfoundation.org/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 4,State Bank Of India,Large Cap,,,0,,no careers page found yet,
 5,ICICI Bank Ltd.,Large Cap,https://www.icicicareers.com/CareerApplicant/career/job-listing/,custom,0,2026-12-06,error: HTTPError: 503 for https://www.icicicareers.com/CareerApplicant/career/job-listing/,
-6,Tata Consultancy Services Ltd.,Large Cap,https://www.tata.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
+6,Tata Consultancy Services Ltd.,Large Cap,https://ibegin.tcsapps.com/candidate/next/en-IN/jobs/search,browser,1175,2026-12-06,ok via browser: 1175 jobs,2026-12-06
 7,Bajaj Finance Limited,Large Cap,https://www.bajajamc.com/careers,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.bajajamc.com/careers,
 8,Larsen & Toubro Limited,Large Cap,https://www.larsentoubro.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 9,Infosys Ltd,Large Cap,https://www.infosys.com/careers/apply.html,custom,0,2026-12-06,error: HTTPError: 403 Client Error: Forbidden for url: https://www.infosys.com/careers/apply.html,
@@ -235,7 +235,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 234,Container Corporation Of India Ltd.,Mid Cap,https://www.jagranjosh.com/articles/job-vacancies-for-mba-graduates-in-container-corporation-of-india-ltd-1350642285-1,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 235,Narayana Hrudayalaya Limited,Mid Cap,https://jobs.narayanahealth.org/viewalljobs/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 236,Ajanta Pharma Ltd.,Mid Cap,https://career44.sapsf.com/career?company=ajantaphar&career_ns=job_listing&navBarLevel=JOB_SEARCH&career_job_req_id=7348,successfactors,0,2026-12-06,skipped: robots.txt disallows https://career44.sapsf.com/career?company=ajantaphar&career_ns=job_listing&navBarLevel=JOB_SEARCH&career_job_req_id=7348,
-237,Blue Star Ltd,Mid Cap,https://www.bluestarindia.com/careers,custom,0,2026-12-06,"error: ReadTimeout: HTTPSConnectionPool(host='www.bluestarindia.com', port=443): Read timed out. (read timeout=25)",
+237,Blue Star Ltd,Mid Cap,https://www.bluestarindia.com/careers,custom,0,2026-12-06,error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.bluestarindia.com/careers,
 238,Escorts Kubota Limited,Mid Cap,https://www.escortskubota.com/career/jobs-at-ekl,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 239,Dalmia Bharat Limited,Mid Cap,https://fa-ekwr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 240,Indian Renewable Energy Development Agency Limited,Mid Cap,https://www.livelaw.in/job-updates/multiple-vacancies-at-indian-renewable-energy-development-agency-limited-ireda-305832,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
@@ -550,7 +550,7 @@ rank,company,category,careers_url,platform,open_jobs,last_run,last_result,last_s
 549,Jubilant Ingrevia Limited,Small Cap,https://jubilantcareer.jubl.com/,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 550,SBFC Finance Limited,Small Cap,https://www.sbfc.com/current-opening,custom,0,2026-12-06,error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.sbfc.com/current-opening,
 551,Sanofi Consumer Healthcare India Limited,Small Cap,"https://jobs.sanofi.com/en/search-jobs?acm=ALL&alrpm=798544&ascf=[%7B%22key%22:%22custom_fields.CareerArea%22,%22value%22:%22Early+Careers%22%7D]",careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
-552,Elecon Engineering Co. Ltd.,Small Cap,https://www.elecon.com/careers,custom,0,2026-12-06,skipped: robots.txt disallows https://www.elecon.com/careers,
+552,Elecon Engineering Co. Ltd.,Small Cap,https://www.elecon.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 553,Garware Hi-Tech Films Limited,Small Cap,https://www.garwarefibres.com/careers,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06
 554,RITES Limited,Small Cap,https://rites.com/career,custom,0,2026-12-06,"error: SSLError: HTTPSConnectionPool(host='rites.com', port=443): Max retries exceeded with url: /career (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
 555,Medplus Health Services Limited,Small Cap,https://ohs.medplusindia.com/store-job-application,careers-page,0,2026-12-06,ok via careers-page: 0 jobs,2026-12-06

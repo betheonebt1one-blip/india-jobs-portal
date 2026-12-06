@@ -4,7 +4,7 @@ rank,company,careers_url,platform,how,checked_on
 3,Bharti Airtel Ltd.,https://bhartiairtelfoundation.org/careers,custom,serper,2026-12-06
 4,State Bank Of India,,,not_found,2026-12-06
 5,ICICI Bank Ltd.,https://www.icicicareers.com/CareerApplicant/career/job-listing/,custom,serper,2026-12-06
-6,Tata Consultancy Services Ltd.,https://www.tata.com/careers,custom,serper,2026-12-06
+6,Tata Consultancy Services Ltd.,https://ibegin.tcsapps.com/candidate/next/en-IN/jobs/search,custom,override,2026-12-06
 7,Bajaj Finance Limited,https://www.bajajamc.com/careers,custom,serper,2026-12-06
 8,Larsen & Toubro Limited,https://www.larsentoubro.com/careers,custom,serper,2026-12-06
 9,Infosys Ltd,https://www.infosys.com/careers/apply.html,custom,serper,2026-12-06
